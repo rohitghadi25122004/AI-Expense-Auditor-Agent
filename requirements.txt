@@ -1,0 +1,8 @@
+pandas
+gradio
+fpdf
+langchain-ollama
+langchain-community
+langchain-core
+faker
+

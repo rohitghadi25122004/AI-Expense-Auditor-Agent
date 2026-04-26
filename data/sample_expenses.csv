@@ -1,0 +1,501 @@
+Transaction_ID,Date,Employee_Name,Department,Project_Code,Merchant,Category,Amount,Tax_Amount,Currency,Payment_Method,Description,Approval_Status
+TXN-2026021,2026-04-21,Tanay Sheth,Financial Planning,PRJ-BETA,Zoom Video Communications,Software,32453,5841.54,INR,Direct Bill,Security suite subscription for employee laptops - Project Alpha,Approved
+TXN-2026175,2026-03-24,Yochana Gokhale,Financial Planning,PRJ-ALPHA,Microsoft Azure,Software,29916,5384.88,INR,Corporate Card,API usage fees for third-party integrations,Pending
+TXN-2026425,2026-04-12,Sudiksha Raju,Operations,PRJ-BETA,Lenskart (Corporate Eye Check),Office Supplies,5087,915.66,INR,Direct Bill,Monitor stands for Engineering team,Pending
+VIOL-M-4,2026-04-16,Kritika Krishnan,Operations,PRJ-DELTA,Fine Dining & Spirits,Meals,7955,1431.9,INR,Corporate Card,Team dinner at expensive rooftop bar (Policy limit ₹2000),Pending
+TXN-2026177,2026-03-28,Pranav Sabharwal,Operations,CORP-GEN,Marriott International,Travel,5360,964.8,INR,Corporate Card,Flight to Bangalore for client meeting,Approved
+TXN-2026125,2026-04-21,Jatin Sodhi,Talent Acquisition,CORP-GEN,GitHub Enterprise,Software,36885,6639.3,INR,Cash,API usage fees for third-party integrations,Approved
+TXN-2026459,2026-03-21,Qadim Chatterjee,Operations,PRJ-GAMMA,Social Offline,Meals,3501,630.18,INR,Cash,Dinner with potential client from ABC Corp,Approved
+TXN-2026334,2026-03-28,Upkaar Date,Global Sales,PRJ-GAMMA,GitHub Enterprise,Software,28085,5055.3,INR,Personal Card,Cloud infrastructure hosting for production environment,Approved
+TXN-2026209,2026-04-19,Waida Saini,Brand Marketing,CORP-GEN,Amazon Business India,Office Supplies,13878,2498.04,INR,Personal Card,Ergonomic chairs for new joiners - Project Alpha,Approved
+TXN-2026130,2026-03-26,Gagan Babu,Financial Planning,PRJ-DELTA,Amazon Business India,Office Supplies,2669,480.42,INR,Corporate Card,Monitor stands for Engineering team - Project Alpha,Approved
+TXN-2026202,2026-04-12,Kavya Mahal,Financial Planning,PRJ-ALPHA,Haldiram's,Meals,9028,1625.04,INR,Direct Bill,Team lunch for project milestone celebration - Project Gamma,Pending
+TXN-2026122,2026-03-16,Ayush Dhaliwal,Brand Marketing,PRJ-BETA,Staples,Office Supplies,5007,901.26,INR,Corporate Card,Stationery and printing supplies for Marketing,Approved
+TXN-2026189,2026-03-15,Samar Swaminathan,Financial Planning,PRJ-DELTA,Air India,Travel,9416,1694.88,INR,Corporate Card,Accommodation for 2 nights - Tech Conference,Approved
+TXN-2026395,2026-04-18,Owen Vaidya,Talent Acquisition,PRJ-GAMMA,AWS Cloud Services,Software,13730,2471.4,INR,Direct Bill,Monthly subscription for team collaboration,Pending
+TXN-2026326,2026-04-04,Aahana Rout,Global Sales,PRJ-BETA,Swiggy Corporate,Meals,1734,312.12,INR,Corporate Card,Dinner with potential client from ABC Corp - Project Beta,Approved
+TXN-2026073,2026-04-09,Ranbir Baria,Legal & Compliance,CORP-GEN,Taj Mahal Hotel - Dining,Meals,6482,1166.76,INR,Direct Bill,Coffee and snacks for departmental brainstorming,Pending
+TXN-2026067,2026-04-14,Ishani Chakraborty,Legal & Compliance,PRJ-BETA,Social Offline,Meals,1656,298.08,INR,Direct Bill,Coffee and snacks for departmental brainstorming,Pending
+TXN-2026205,2026-04-22,Alka Sankar,Operations,CORP-GEN,Marriott International,Travel,12678,2282.04,INR,Corporate Card,Flight to Bangalore for client meeting,Approved
+TXN-2026044,2026-04-11,Tara Bahri,Operations,PRJ-DELTA,Zomato for Business,Meals,7189,1294.02,INR,Cash,Coffee and snacks for departmental brainstorming,Approved
+TXN-2026353,2026-04-17,Xiti Kulkarni,Brand Marketing,PRJ-ALPHA,Marriott International,Travel,7666,1379.88,INR,Corporate Card,Auto-rickshaw reimbursement for local commute,Approved
+TXN-2026362,2026-03-27,Aarav Mohan,Global Sales,CORP-GEN,HP India,Office Supplies,8849,1592.82,INR,Personal Card,Stationery and printing supplies for Marketing - Project Beta,Approved
+TXN-2026029,2026-03-22,Mitali Sagar,Operations,PRJ-ALPHA,Ola Cabs,Travel,2188,393.84,INR,Corporate Card,Flight to Bangalore for client meeting - Project Beta,Approved
+TXN-2026034,2026-04-04,Girish Cheema,Global Sales,PRJ-GAMMA,Air India,Travel,6591,1186.38,INR,Corporate Card,Auto-rickshaw reimbursement for local commute,Pending
+TXN-2026363,2026-03-30,Anjali Kapoor,Brand Marketing,CORP-GEN,Taj Hotels,Travel,7402,1332.36,INR,Corporate Card,Flight to Bangalore for client meeting,Approved
+TXN-2026332,2026-03-29,Harrison Rattan,Brand Marketing,PRJ-BETA,Zomato for Business,Meals,10945,1970.1,INR,Cash,Team lunch for project milestone celebration,Approved
+TXN-2026390,2026-03-14,Balvan Arya,Financial Planning,PRJ-ALPHA,Zoom Video Communications,Software,5613,1010.34,INR,Personal Card,Annual license renewal for development tools,Pending
+TXN-2026105,2026-04-04,Faris Kumar,Financial Planning,PRJ-ALPHA,Uber India,Travel,6004,1080.72,INR,Cash,Intercity train travel for branch audit - Project Alpha,Approved
+TXN-2026391,2026-04-11,Jagrati Padmanabhan,Talent Acquisition,CORP-GEN,Staples,Office Supplies,7153,1287.54,INR,Personal Card,Stationery and printing supplies for Marketing,Approved
+TXN-2026290,2026-03-22,Finn Kannan,Operations,PRJ-DELTA,Urban Ladder,Office Supplies,10551,1899.18,INR,Cash,Ergonomic chairs for new joiners,Approved
+TXN-2026083,2026-04-13,Chatura Bhardwaj,Legal & Compliance,PRJ-BETA,Blue Tokai Coffee Roasters,Meals,1292,232.56,INR,Cash,Dinner with potential client from ABC Corp - Project Gamma,Approved
+TXN-2026399,2026-04-19,Peter Manda,Global Sales,PRJ-ALPHA,Ola Cabs,Travel,8388,1509.84,INR,Cash,Flight to Bangalore for client meeting - Project Titan,Pending
+TXN-2026314,2026-03-12,Netra Bora,Financial Planning,PRJ-ALPHA,Amazon Business India,Office Supplies,1814,326.52,INR,Direct Bill,"Breakroom supplies (tea, coffee, snacks)",Approved
+TXN-2026134,2026-03-17,Omisha Gade,Brand Marketing,PRJ-BETA,Datadog Monitoring,Software,33376,6007.68,INR,Corporate Card,Cloud infrastructure hosting for production environment - Project Beta,Pending
+TXN-2026417,2026-04-10,Bhavini Chander,Global Sales,CORP-GEN,Lenskart (Corporate Eye Check),Office Supplies,356,64.08,INR,Personal Card,Laptop accessories (chargers and mice),Pending
+TXN-2026235,2026-03-24,Qasim Bhatt,Product Engineering,PRJ-GAMMA,Staples,Office Supplies,4681,842.58,INR,Corporate Card,Monitor stands for Engineering team,Approved
+TXN-2026059,2026-03-14,Waida Butala,Global Sales,PRJ-ALPHA,Zomato for Business,Meals,11025,1984.5,INR,Personal Card,Overtime dinner for finance team - Project Gamma,Pending
+TXN-2026356,2026-04-05,Charita Chaudhari,Talent Acquisition,CORP-GEN,Uber India,Travel,9309,1675.62,INR,Corporate Card,Auto-rickshaw reimbursement for local commute - Project Gamma,Approved
+TXN-2026041,2026-03-25,Ekani Pandit,Talent Acquisition,PRJ-ALPHA,Blue Tokai Coffee Roasters,Meals,9023,1624.14,INR,Direct Bill,Dinner with potential client from ABC Corp - Project Titan,Approved
+TXN-2026301,2026-04-01,Pranav Chacko,Operations,PRJ-BETA,Amazon Business India,Office Supplies,3507,631.26,INR,Direct Bill,Monitor stands for Engineering team,Approved
+TXN-2026365,2026-04-07,Chatura Dutta,Product Engineering,PRJ-DELTA,Air India,Travel,10730,1931.4,INR,Cash,Auto-rickshaw reimbursement for local commute - Project Titan,Pending
+TXN-2026057,2026-03-12,Oeshi Shenoy,Talent Acquisition,PRJ-GAMMA,Lenskart (Corporate Eye Check),Office Supplies,9237,1662.66,INR,Cash,Ergonomic chairs for new joiners,Approved
+TXN-2026380,2026-04-05,Panini Sharaf,Global Sales,PRJ-BETA,Ola Cabs,Travel,11361,2044.98,INR,Direct Bill,Accommodation for 2 nights - Tech Conference,Approved
+TXN-2026249,2026-04-23,Owen Savant,Brand Marketing,PRJ-ALPHA,Slack Technologies,Software,35596,6407.28,INR,Personal Card,Cloud infrastructure hosting for production environment,Approved
+TXN-2026378,2026-03-23,Yashodhara Lad,Product Engineering,PRJ-DELTA,Zomato for Business,Meals,8256,1486.08,INR,Corporate Card,Overtime dinner for finance team - Project Beta,Pending
+TXN-2026258,2026-04-10,Prisha Shanker,Operations,PRJ-BETA,Indigo Airlines,Travel,12341,2221.38,INR,Direct Bill,Cab from airport to hotel - Q3 Sales Kickoff,Pending
+TXN-2026165,2026-03-14,Darpan Prasad,Talent Acquisition,CORP-GEN,Zoom Video Communications,Software,24165,4349.7,INR,Direct Bill,Cloud infrastructure hosting for production environment,Approved
+TXN-2026242,2026-04-16,Falak Chowdhury,Talent Acquisition,PRJ-ALPHA,Haldiram's,Meals,13805,2484.9,INR,Corporate Card,Team lunch for project milestone celebration - Project Alpha,Pending
+TXN-2026138,2026-04-22,Qadim Mahajan,Global Sales,PRJ-ALPHA,AWS Cloud Services,Software,33826,6088.68,INR,Cash,Monthly subscription for team collaboration,Pending
+TXN-2026076,2026-03-19,Neha Parmer,Financial Planning,PRJ-GAMMA,Zoom Video Communications,Software,5783,1040.94,INR,Corporate Card,Annual license renewal for development tools,Pending
+TXN-2026055,2026-03-25,Faraj Shankar,Product Engineering,PRJ-BETA,Atlassian Jira,Software,29021,5223.78,INR,Corporate Card,Security suite subscription for employee laptops,Pending
+TXN-2026389,2026-03-30,Dhruv Chaudhuri,Global Sales,PRJ-DELTA,Zoom Video Communications,Software,43682,7862.76,INR,Corporate Card,Monthly subscription for team collaboration,Approved
+TXN-2026001,2026-03-13,Maanav Shanker,Talent Acquisition,CORP-GEN,AWS Cloud Services,Software,5151,927.18,INR,Cash,Cloud infrastructure hosting for production environment,Approved
+TXN-2026115,2026-04-01,Eta Sachdeva,Legal & Compliance,PRJ-BETA,Dell Technologies,Office Supplies,3500,630.0,INR,Cash,"Breakroom supplies (tea, coffee, snacks) - Project Alpha",Approved
+TXN-2026117,2026-04-07,Lajita Mital,Operations,CORP-GEN,Dell Technologies,Office Supplies,13348,2402.64,INR,Cash,"Breakroom supplies (tea, coffee, snacks)",Pending
+TXN-2026415,2026-04-06,Vihaan Madan,Brand Marketing,PRJ-ALPHA,Dell Technologies,Office Supplies,13319,2397.42,INR,Personal Card,Stationery and printing supplies for Marketing,Approved
+TXN-2026454,2026-03-30,Jagat Shenoy,Operations,PRJ-ALPHA,MakeMyTrip Business,Travel,4074,733.32,INR,Cash,Flight to Bangalore for client meeting,Pending
+TXN-2026404,2026-04-15,Charan Naidu,Brand Marketing,PRJ-ALPHA,Indigo Airlines,Travel,11927,2146.86,INR,Cash,Auto-rickshaw reimbursement for local commute - Project Beta,Approved
+TXN-2026438,2026-03-23,Sara Bali,Operations,PRJ-GAMMA,Air India,Travel,9907,1783.26,INR,Personal Card,Flight to Bangalore for client meeting,Pending
+TXN-2026305,2026-04-10,Urishilla Tella,Talent Acquisition,PRJ-BETA,Slack Technologies,Software,34330,6179.4,INR,Direct Bill,API usage fees for third-party integrations,Pending
+TXN-2026023,2026-03-18,Faraj Bath,Talent Acquisition,PRJ-ALPHA,Swiggy Corporate,Meals,1928,347.04,INR,Cash,Team lunch for project milestone celebration,Approved
+TXN-2026136,2026-03-12,Theodore Vig,Legal & Compliance,PRJ-GAMMA,Microsoft Azure,Software,34715,6248.7,INR,Personal Card,Annual license renewal for development tools,Approved
+TXN-2026266,2026-04-06,Aryan Chakrabarti,Brand Marketing,PRJ-GAMMA,Haldiram's,Meals,5730,1031.4,INR,Corporate Card,Overtime dinner for finance team - Project Titan,Approved
+TXN-2026372,2026-03-17,Jacob Ramakrishnan,Legal & Compliance,CORP-GEN,Haldiram's,Meals,2155,387.9,INR,Direct Bill,Coffee and snacks for departmental brainstorming - Project Alpha,Approved
+TXN-2026307,2026-03-19,Yashica Jaggi,Legal & Compliance,PRJ-GAMMA,Urban Ladder,Office Supplies,12512,2252.16,INR,Direct Bill,"Breakroom supplies (tea, coffee, snacks) - Project Alpha",Approved
+TXN-2026196,2026-03-23,Zaitra Peri,Legal & Compliance,PRJ-ALPHA,Slack Technologies,Software,18650,3357.0,INR,Corporate Card,API usage fees for third-party integrations,Pending
+TXN-2026224,2026-03-30,Quincy Vohra,Product Engineering,PRJ-GAMMA,Slack Technologies,Software,5986,1077.48,INR,Personal Card,Annual license renewal for development tools,Approved
+TXN-2026313,2026-03-19,Ishwar Gole,Financial Planning,CORP-GEN,Swiggy Corporate,Meals,3632,653.76,INR,Cash,Dinner with potential client from ABC Corp,Approved
+TXN-2026087,2026-04-11,Saanvi Keer,Brand Marketing,PRJ-GAMMA,HP India,Office Supplies,13719,2469.42,INR,Personal Card,Laptop accessories (chargers and mice),Pending
+TXN-2026312,2026-04-07,Samarth Raj,Legal & Compliance,PRJ-ALPHA,Zomato for Business,Meals,9964,1793.52,INR,Cash,Working lunch during weekend deployment,Approved
+TXN-2026153,2026-03-12,Megha Thaker,Product Engineering,CORP-GEN,Atlassian Jira,Software,13904,2502.72,INR,Personal Card,Security suite subscription for employee laptops,Pending
+TXN-2026256,2026-03-14,Mugdha Sheth,Global Sales,PRJ-GAMMA,Blue Tokai Coffee Roasters,Meals,6271,1128.78,INR,Corporate Card,Dinner with potential client from ABC Corp,Approved
+TXN-2026293,2026-03-25,Gaurangi Keer,Legal & Compliance,PRJ-ALPHA,Taj Hotels,Travel,14057,2530.26,INR,Cash,Flight to Bangalore for client meeting,Approved
+TXN-2026440,2026-03-22,Edhitha Mohanty,Brand Marketing,CORP-GEN,Microsoft Azure,Software,22677,4081.86,INR,Cash,Cloud infrastructure hosting for production environment - Project Titan,Pending
+TXN-2026176,2026-04-09,Bhavika Vig,Brand Marketing,PRJ-ALPHA,Datadog Monitoring,Software,7127,1282.86,INR,Personal Card,API usage fees for third-party integrations,Approved
+TXN-2026052,2026-03-14,Nidhi Gara,Global Sales,PRJ-DELTA,Amazon Business India,Office Supplies,13575,2443.5,INR,Cash,Laptop accessories (chargers and mice) - Project Gamma,Approved
+TXN-2026311,2026-03-12,Abeer Roy,Talent Acquisition,PRJ-ALPHA,Slack Technologies,Software,5981,1076.58,INR,Cash,Security suite subscription for employee laptops - Project Gamma,Approved
+TXN-2026429,2026-03-31,Dayamai Kakar,Brand Marketing,PRJ-DELTA,Microsoft Azure,Software,6849,1232.82,INR,Personal Card,Security suite subscription for employee laptops,Approved
+TXN-2026018,2026-03-30,Pratyush Sarin,Financial Planning,PRJ-GAMMA,Microsoft Azure,Software,37222,6699.96,INR,Cash,Monthly subscription for team collaboration,Pending
+TXN-2026451,2026-03-25,Harini Jhaveri,Product Engineering,CORP-GEN,Social Offline,Meals,11547,2078.46,INR,Direct Bill,Team lunch for project milestone celebration - Project Gamma,Approved
+TXN-2026349,2026-03-31,Ekalinga Kohli,Product Engineering,CORP-GEN,Datadog Monitoring,Software,32525,5854.5,INR,Corporate Card,Annual license renewal for development tools,Approved
+TXN-2026321,2026-03-11,Elijah Murty,Global Sales,PRJ-DELTA,Staples,Office Supplies,7033,1265.94,INR,Personal Card,Ergonomic chairs for new joiners,Approved
+TXN-2026355,2026-03-20,Hemal Bose,Talent Acquisition,PRJ-ALPHA,Datadog Monitoring,Software,25703,4626.54,INR,Corporate Card,Annual license renewal for development tools,Approved
+TXN-2026106,2026-03-25,Jai Pathak,Financial Planning,PRJ-GAMMA,Ola Cabs,Travel,10747,1934.46,INR,Direct Bill,Intercity train travel for branch audit - Project Beta,Approved
+TXN-2026366,2026-03-26,Gagan Sagar,Operations,PRJ-DELTA,Indigo Airlines,Travel,11356,2044.08,INR,Corporate Card,Cab from airport to hotel - Q3 Sales Kickoff,Pending
+TXN-2026408,2026-04-01,Shivansh Pingle,Global Sales,CORP-GEN,Microsoft Azure,Software,13536,2436.48,INR,Cash,API usage fees for third-party integrations,Approved
+TXN-2026467,2026-03-21,Dayita Gokhale,Financial Planning,PRJ-DELTA,Swiggy Corporate,Meals,10355,1863.9,INR,Direct Bill,Dinner with potential client from ABC Corp - Project Alpha,Approved
+TXN-2026345,2026-03-24,Raksha Acharya,Talent Acquisition,CORP-GEN,Zomato for Business,Meals,8784,1581.12,INR,Direct Bill,Overtime dinner for finance team,Pending
+TXN-2026038,2026-04-18,Frado Chander,Operations,CORP-GEN,Dell Technologies,Office Supplies,12823,2308.14,INR,Cash,"Breakroom supplies (tea, coffee, snacks) - Project Alpha",Pending
+TXN-2026199,2026-04-14,Naveen Pathak,Operations,PRJ-GAMMA,Swiggy Corporate,Meals,2554,459.72,INR,Personal Card,Dinner with potential client from ABC Corp,Approved
+TXN-2026141,2026-04-16,Orinder Bal,Financial Planning,CORP-GEN,MakeMyTrip Business,Travel,11486,2067.48,INR,Corporate Card,Accommodation for 2 nights - Tech Conference - Project Titan,Approved
+TXN-2026123,2026-04-22,Yashoda Toor,Talent Acquisition,PRJ-ALPHA,Datadog Monitoring,Software,6048,1088.64,INR,Direct Bill,API usage fees for third-party integrations,Approved
+TXN-2026025,2026-03-13,Ijaya Behl,Talent Acquisition,PRJ-BETA,AWS Cloud Services,Software,30981,5576.58,INR,Personal Card,Security suite subscription for employee laptops,Approved
+TXN-2026171,2026-04-09,Aarav Chada,Global Sales,PRJ-DELTA,HP India,Office Supplies,2663,479.34,INR,Corporate Card,Ergonomic chairs for new joiners,Approved
+TXN-2026112,2026-03-17,Ekansh Ravi,Legal & Compliance,PRJ-BETA,Taj Mahal Hotel - Dining,Meals,10559,1900.62,INR,Cash,Overtime dinner for finance team - Project Gamma,Approved
+TXN-2026259,2026-04-10,Qasim Kara,Product Engineering,PRJ-DELTA,Uber India,Travel,1629,293.22,INR,Personal Card,Flight to Bangalore for client meeting - Project Gamma,Approved
+TXN-2026004,2026-04-23,Ayushman Das,Global Sales,PRJ-DELTA,GitHub Enterprise,Software,17853,3213.54,INR,Cash,Security suite subscription for employee laptops - Project Gamma,Approved
+TXN-2026162,2026-03-10,Januja Rau,Talent Acquisition,PRJ-DELTA,GitHub Enterprise,Software,19246,3464.28,INR,Cash,Annual license renewal for development tools,Approved
+TXN-2026098,2026-03-19,Aahana Mammen,Talent Acquisition,CORP-GEN,HP India,Office Supplies,8007,1441.26,INR,Cash,Ergonomic chairs for new joiners,Approved
+TXN-2026099,2026-04-08,Krishna Tandon,Product Engineering,CORP-GEN,Staples,Office Supplies,3421,615.78,INR,Personal Card,Stationery and printing supplies for Marketing,Pending
+TXN-2026080,2026-03-30,Qushi Deo,Global Sales,PRJ-ALPHA,Datadog Monitoring,Software,29994,5398.92,INR,Cash,Cloud infrastructure hosting for production environment - Project Beta,Approved
+TXN-2026246,2026-03-20,Tripti Bajaj,Talent Acquisition,PRJ-BETA,Zomato for Business,Meals,9296,1673.28,INR,Corporate Card,Working lunch during weekend deployment - Project Gamma,Approved
+TXN-2026468,2026-03-15,Suhani Sanghvi,Global Sales,CORP-GEN,Staples,Office Supplies,2794,502.92,INR,Direct Bill,Monitor stands for Engineering team,Approved
+TXN-2026124,2026-03-20,Eta Sibal,Operations,PRJ-DELTA,Swiggy Corporate,Meals,6132,1103.76,INR,Direct Bill,Team lunch for project milestone celebration,Approved
+TXN-2026037,2026-04-08,Gagan Kade,Product Engineering,PRJ-ALPHA,Zomato for Business,Meals,452,81.36,INR,Direct Bill,Overtime dinner for finance team,Approved
+TXN-2026325,2026-03-26,Amruta Dave,Product Engineering,PRJ-BETA,Taj Mahal Hotel - Dining,Meals,4355,783.9,INR,Corporate Card,Dinner with potential client from ABC Corp,Approved
+TXN-2026190,2026-03-18,Gopal Peri,Talent Acquisition,CORP-GEN,HP India,Office Supplies,6630,1193.4,INR,Direct Bill,Laptop accessories (chargers and mice) - Project Titan,Approved
+TXN-2026435,2026-04-12,Fariq Rajagopalan,Operations,PRJ-DELTA,Datadog Monitoring,Software,30464,5483.52,INR,Corporate Card,Security suite subscription for employee laptops,Pending
+TXN-2026430,2026-03-13,Ojasvi Gulati,Talent Acquisition,CORP-GEN,Staples,Office Supplies,6622,1191.96,INR,Personal Card,"Breakroom supplies (tea, coffee, snacks)",Approved
+TXN-2026291,2026-03-23,Oviya Batra,Talent Acquisition,PRJ-DELTA,Datadog Monitoring,Software,23820,4287.6,INR,Corporate Card,Monthly subscription for team collaboration,Approved
+TXN-2026294,2026-04-17,Yashasvi Dhillon,Financial Planning,PRJ-ALPHA,Atlassian Jira,Software,37745,6794.1,INR,Corporate Card,Cloud infrastructure hosting for production environment - Project Alpha,Approved
+TXN-2026131,2026-04-08,Chatura Shetty,Talent Acquisition,CORP-GEN,Swiggy Corporate,Meals,12361,2224.98,INR,Personal Card,Team lunch for project milestone celebration - Project Gamma,Approved
+TXN-2026411,2026-04-11,Kabir Konda,Operations,CORP-GEN,Slack Technologies,Software,44853,8073.54,INR,Personal Card,Monthly subscription for team collaboration,Pending
+TXN-2026088,2026-04-16,Chatura Sane,Talent Acquisition,PRJ-GAMMA,MakeMyTrip Business,Travel,7883,1418.94,INR,Personal Card,Flight to Bangalore for client meeting - Project Gamma,Approved
+TXN-2026265,2026-03-11,Jalsa Murthy,Global Sales,PRJ-GAMMA,Datadog Monitoring,Software,15164,2729.52,INR,Direct Bill,Cloud infrastructure hosting for production environment,Approved
+TXN-2026418,2026-03-10,Jagdish Chand,Operations,PRJ-ALPHA,Amazon Business India,Office Supplies,3641,655.38,INR,Personal Card,Monitor stands for Engineering team,Pending
+VIOL-P-6,2026-04-15,Fiyaz Shere,Financial Planning,CORP-GEN,Amazon.in Personal,Office Supplies,18000,3240.0,INR,Corporate Card,Home Kitchen Appliance,Pending
+TXN-2026181,2026-03-17,Zashil Ravel,Product Engineering,CORP-GEN,HP India,Office Supplies,8101,1458.18,INR,Corporate Card,Monitor stands for Engineering team,Pending
+TXN-2026409,2026-04-12,Avni Char,Operations,PRJ-BETA,Atlassian Jira,Software,20379,3668.22,INR,Cash,Security suite subscription for employee laptops - Project Gamma,Approved
+TXN-2026116,2026-03-16,Hitesh Murty,Product Engineering,PRJ-DELTA,Dell Technologies,Office Supplies,9540,1717.2,INR,Cash,Monitor stands for Engineering team - Project Gamma,Approved
+TXN-2026407,2026-03-14,Qadim Dubey,Brand Marketing,CORP-GEN,Zomato for Business,Meals,779,140.22,INR,Cash,Team lunch for project milestone celebration,Approved
+TXN-2026269,2026-04-21,Maanav Raju,Talent Acquisition,PRJ-GAMMA,Zoom Video Communications,Software,26288,4731.84,INR,Personal Card,Monthly subscription for team collaboration,Approved
+TXN-2026457,2026-04-15,Priya Dayal,Operations,PRJ-ALPHA,Staples,Office Supplies,987,177.66,INR,Corporate Card,"Breakroom supplies (tea, coffee, snacks) - Project Gamma",Pending
+TXN-2026143,2026-04-09,Pahal Roy,Operations,CORP-GEN,Urban Ladder,Office Supplies,9087,1635.66,INR,Cash,"Breakroom supplies (tea, coffee, snacks)",Approved
+TXN-2026223,2026-03-19,Siya Krishnan,Product Engineering,PRJ-BETA,Slack Technologies,Software,14028,2525.04,INR,Corporate Card,Security suite subscription for employee laptops,Approved
+TXN-2026397,2026-03-12,Tejas Khanna,Global Sales,PRJ-BETA,AWS Cloud Services,Software,39841,7171.38,INR,Corporate Card,Cloud infrastructure hosting for production environment,Pending
+TXN-2026028,2026-04-06,Pavani Lall,Brand Marketing,PRJ-ALPHA,Amazon Business India,Office Supplies,14957,2692.26,INR,Cash,Laptop accessories (chargers and mice),Pending
+TXN-2026045,2026-03-28,Amara Ben,Financial Planning,PRJ-ALPHA,Urban Ladder,Office Supplies,1386,249.48,INR,Cash,Stationery and printing supplies for Marketing,Approved
+TXN-2026026,2026-03-29,Abha Ben,Financial Planning,PRJ-ALPHA,Zoom Video Communications,Software,5487,987.66,INR,Direct Bill,Security suite subscription for employee laptops - Project Beta,Approved
+TXN-2026013,2026-04-07,Farhan Sarma,Operations,PRJ-GAMMA,Uber India,Travel,7164,1289.52,INR,Cash,Flight to Bangalore for client meeting,Approved
+TXN-2026148,2026-03-31,Chakradev Prasad,Product Engineering,PRJ-DELTA,Urban Ladder,Office Supplies,4395,791.1,INR,Personal Card,Monitor stands for Engineering team,Pending
+TXN-2026359,2026-03-31,Devika Dasgupta,Brand Marketing,PRJ-DELTA,Dell Technologies,Office Supplies,1516,272.88,INR,Direct Bill,Monitor stands for Engineering team,Pending
+TXN-2026103,2026-04-15,Charvi Krish,Global Sales,PRJ-BETA,Social Offline,Meals,2333,419.94,INR,Corporate Card,Coffee and snacks for departmental brainstorming - Project Alpha,Pending
+TXN-2026402,2026-04-02,Gauri Mitter,Global Sales,CORP-GEN,Amazon Business India,Office Supplies,6906,1243.08,INR,Personal Card,Laptop accessories (chargers and mice),Pending
+TXN-2026323,2026-03-16,Charita Borra,Talent Acquisition,CORP-GEN,Taj Hotels,Travel,4950,891.0,INR,Direct Bill,Auto-rickshaw reimbursement for local commute,Approved
+TXN-2026109,2026-04-08,Chandresh Pall,Operations,PRJ-ALPHA,Amazon Business India,Office Supplies,5550,999.0,INR,Personal Card,Monitor stands for Engineering team,Pending
+TXN-2026187,2026-03-18,Samarth Wagle,Brand Marketing,PRJ-ALPHA,Haldiram's,Meals,3592,646.56,INR,Direct Bill,Dinner with potential client from ABC Corp,Approved
+TXN-2026298,2026-04-10,Amrita Kulkarni,Brand Marketing,PRJ-ALPHA,Amazon Business India,Office Supplies,11710,2107.8,INR,Personal Card,Monitor stands for Engineering team,Pending
+TXN-2026343,2026-03-30,Ishaan Pandit,Talent Acquisition,PRJ-GAMMA,Indigo Airlines,Travel,868,156.24,INR,Direct Bill,Flight to Bangalore for client meeting,Pending
+TXN-2026051,2026-04-17,Faqid Chakraborty,Brand Marketing,PRJ-ALPHA,GitHub Enterprise,Software,12067,2172.06,INR,Cash,Monthly subscription for team collaboration,Approved
+TXN-2026019,2026-03-23,Alka Ganesan,Brand Marketing,PRJ-BETA,Slack Technologies,Software,15680,2822.4,INR,Personal Card,Monthly subscription for team collaboration,Approved
+TXN-2026352,2026-04-23,Chaaya Mani,Financial Planning,CORP-GEN,Slack Technologies,Software,32556,5860.08,INR,Direct Bill,Monthly subscription for team collaboration - Project Beta,Approved
+TXN-2026089,2026-04-06,Rayaan Gandhi,Brand Marketing,PRJ-GAMMA,Air India,Travel,11512,2072.16,INR,Personal Card,Cab from airport to hotel - Q3 Sales Kickoff,Approved
+TXN-2026169,2026-04-17,Harrison Bhargava,Legal & Compliance,PRJ-GAMMA,Taj Hotels,Travel,9558,1720.44,INR,Cash,Accommodation for 2 nights - Tech Conference,Approved
+TXN-2026351,2026-04-14,Jagat Sen,Brand Marketing,PRJ-ALPHA,Marriott International,Travel,2272,408.96,INR,Cash,Auto-rickshaw reimbursement for local commute - Project Titan,Pending
+TXN-2026364,2026-04-06,Reva Dutta,Global Sales,PRJ-DELTA,Zoom Video Communications,Software,44030,7925.4,INR,Corporate Card,API usage fees for third-party integrations,Pending
+TXN-2026164,2026-04-19,Dakshesh Sandhu,Financial Planning,PRJ-ALPHA,HP India,Office Supplies,12224,2200.32,INR,Corporate Card,Stationery and printing supplies for Marketing,Pending
+TXN-2026280,2026-03-25,Udarsh Ganguly,Brand Marketing,PRJ-GAMMA,Taj Hotels,Travel,6715,1208.7,INR,Personal Card,Intercity train travel for branch audit - Project Gamma,Approved
+TXN-2026152,2026-03-24,Ekapad Bhasin,Financial Planning,PRJ-BETA,Social Offline,Meals,14462,2603.16,INR,Direct Bill,Dinner with potential client from ABC Corp,Approved
+TXN-2026264,2026-03-29,Qushi Parsa,Global Sales,PRJ-BETA,Air India,Travel,9054,1629.72,INR,Corporate Card,Intercity train travel for branch audit,Pending
+TXN-2026036,2026-03-12,Ria Soman,Financial Planning,PRJ-GAMMA,Dell Technologies,Office Supplies,13904,2502.72,INR,Corporate Card,Laptop accessories (chargers and mice),Approved
+TXN-2026054,2026-04-01,Abhiram Ranganathan,Product Engineering,CORP-GEN,Marriott International,Travel,10237,1842.66,INR,Direct Bill,Auto-rickshaw reimbursement for local commute,Approved
+TXN-2026393,2026-04-20,Bishakha Bir,Talent Acquisition,PRJ-GAMMA,AWS Cloud Services,Software,38081,6854.58,INR,Personal Card,Security suite subscription for employee laptops,Pending
+TXN-2026401,2026-04-02,Eta Gulati,Legal & Compliance,PRJ-GAMMA,Ola Cabs,Travel,3560,640.8,INR,Cash,Accommodation for 2 nights - Tech Conference,Approved
+TXN-2026445,2026-04-18,Mason Ahuja,Global Sales,PRJ-BETA,Zomato for Business,Meals,12181,2192.58,INR,Direct Bill,Team lunch for project milestone celebration,Approved
+TXN-2026420,2026-04-20,Zayan Dasgupta,Product Engineering,PRJ-BETA,Atlassian Jira,Software,38881,6998.58,INR,Direct Bill,Monthly subscription for team collaboration - Project Alpha,Approved
+VIOL-V-4,2026-04-17,Abha Tailor,Financial Planning,CORP-GEN,Croma Electronics,Office Supplies,75330,13559.4,INR,Corporate Card,,Pending
+TXN-2026414,2026-04-11,Wishi Kothari,Product Engineering,PRJ-DELTA,Social Offline,Meals,6262,1127.16,INR,Corporate Card,Working lunch during weekend deployment - Project Alpha,Approved
+TXN-2026287,2026-04-07,Waida Bath,Legal & Compliance,PRJ-DELTA,GitHub Enterprise,Software,39518,7113.24,INR,Personal Card,Annual license renewal for development tools - Project Beta,Pending
+TXN-2026082,2026-04-01,Amaira Narula,Financial Planning,CORP-GEN,Swiggy Corporate,Meals,9191,1654.38,INR,Corporate Card,Overtime dinner for finance team,Approved
+TXN-2026281,2026-03-18,Darpan Oak,Operations,PRJ-DELTA,MakeMyTrip Business,Travel,2465,443.7,INR,Corporate Card,Auto-rickshaw reimbursement for local commute,Approved
+TXN-2026276,2026-04-19,Samaksh Jha,Brand Marketing,PRJ-BETA,Social Offline,Meals,621,111.78,INR,Personal Card,Overtime dinner for finance team - Project Beta,Approved
+TXN-2026114,2026-04-23,Omisha Sahni,Financial Planning,PRJ-ALPHA,Haldiram's,Meals,3202,576.36,INR,Personal Card,Team lunch for project milestone celebration,Pending
+TXN-2026318,2026-04-06,Chandresh Basak,Legal & Compliance,PRJ-ALPHA,Ola Cabs,Travel,5429,977.22,INR,Cash,Cab from airport to hotel - Q3 Sales Kickoff,Approved
+TXN-2026146,2026-03-14,Vasudha Raj,Product Engineering,CORP-GEN,Taj Mahal Hotel - Dining,Meals,6735,1212.3,INR,Direct Bill,Team lunch for project milestone celebration - Project Gamma,Approved
+TXN-2026412,2026-03-26,Rachita Maharaj,Talent Acquisition,PRJ-DELTA,Blue Tokai Coffee Roasters,Meals,10139,1825.02,INR,Direct Bill,Coffee and snacks for departmental brainstorming - Project Gamma,Approved
+TXN-2026261,2026-04-20,Noah Vohra,Talent Acquisition,PRJ-DELTA,Microsoft Azure,Software,7363,1325.34,INR,Direct Bill,Monthly subscription for team collaboration,Approved
+TXN-2026423,2026-04-13,Falak Modi,Operations,CORP-GEN,Dell Technologies,Office Supplies,9161,1648.98,INR,Personal Card,Laptop accessories (chargers and mice),Approved
+TXN-2026383,2026-04-18,Wridesh Rana,Operations,PRJ-DELTA,Taj Mahal Hotel - Dining,Meals,3565,641.7,INR,Corporate Card,Overtime dinner for finance team - Project Alpha,Approved
+TXN-2026361,2026-04-09,Advaith Sachar,Operations,PRJ-ALPHA,HP India,Office Supplies,2975,535.5,INR,Corporate Card,Stationery and printing supplies for Marketing,Approved
+TXN-2026039,2026-04-11,Yadavi Radhakrishnan,Talent Acquisition,PRJ-ALPHA,Air India,Travel,7052,1269.36,INR,Direct Bill,Cab from airport to hotel - Q3 Sales Kickoff,Pending
+TXN-2026400,2026-04-11,Ekbal Saini,Global Sales,PRJ-ALPHA,Slack Technologies,Software,34090,6136.2,INR,Direct Bill,Cloud infrastructure hosting for production environment - Project Alpha,Pending
+TXN-2026268,2026-03-24,Gautam Tiwari,Financial Planning,PRJ-ALPHA,Dell Technologies,Office Supplies,3112,560.16,INR,Personal Card,Stationery and printing supplies for Marketing - Project Beta,Approved
+TXN-2026104,2026-04-22,Abeer Patla,Talent Acquisition,PRJ-BETA,Zoom Video Communications,Software,20107,3619.26,INR,Direct Bill,Security suite subscription for employee laptops - Project Beta,Pending
+TXN-2026151,2026-04-19,Zashil Soni,Global Sales,PRJ-GAMMA,Marriott International,Travel,3378,608.04,INR,Corporate Card,Auto-rickshaw reimbursement for local commute,Approved
+TXN-2026182,2026-04-17,Omya Wadhwa,Legal & Compliance,PRJ-DELTA,Air India,Travel,11352,2043.36,INR,Corporate Card,Cab from airport to hotel - Q3 Sales Kickoff,Approved
+TXN-2026201,2026-03-18,Gautami Kapur,Operations,PRJ-GAMMA,Taj Mahal Hotel - Dining,Meals,9394,1690.92,INR,Direct Bill,Working lunch during weekend deployment,Approved
+TXN-2026275,2026-04-02,Vaishnavi Sangha,Talent Acquisition,PRJ-ALPHA,Amazon Business India,Office Supplies,1504,270.72,INR,Personal Card,Monitor stands for Engineering team,Approved
+TXN-2026403,2026-03-12,Meera Bhatnagar,Global Sales,PRJ-BETA,Lenskart (Corporate Eye Check),Office Supplies,8589,1546.02,INR,Corporate Card,"Breakroom supplies (tea, coffee, snacks)",Pending
+TXN-2026250,2026-03-10,Amara Agarwal,Global Sales,CORP-GEN,Zoom Video Communications,Software,15698,2825.64,INR,Cash,Security suite subscription for employee laptops - Project Alpha,Approved
+TXN-2026012,2026-04-18,Ijaya Sani,Product Engineering,PRJ-GAMMA,Haldiram's,Meals,13331,2399.58,INR,Personal Card,Dinner with potential client from ABC Corp,Approved
+TXN-2026437,2026-04-08,William Nadkarni,Talent Acquisition,CORP-GEN,Slack Technologies,Software,16965,3053.7,INR,Cash,Annual license renewal for development tools,Approved
+TXN-2026247,2026-04-09,Yauvani Pradhan,Talent Acquisition,PRJ-GAMMA,Datadog Monitoring,Software,12245,2204.1,INR,Direct Bill,API usage fees for third-party integrations,Approved
+TXN-2026320,2026-03-27,Inaya D’Alia,Operations,PRJ-GAMMA,Taj Hotels,Travel,11741,2113.38,INR,Cash,Cab from airport to hotel - Q3 Sales Kickoff - Project Alpha,Pending
+TXN-2026240,2026-03-30,Champak Mane,Financial Planning,PRJ-BETA,Swiggy Corporate,Meals,9392,1690.56,INR,Direct Bill,Working lunch during weekend deployment - Project Beta,Approved
+TXN-2026277,2026-03-15,Ayaan Nagy,Global Sales,PRJ-BETA,Blue Tokai Coffee Roasters,Meals,14152,2547.36,INR,Corporate Card,Team lunch for project milestone celebration - Project Alpha,Approved
+TXN-2026308,2026-04-12,Zaitra Bhatti,Product Engineering,PRJ-BETA,Lenskart (Corporate Eye Check),Office Supplies,10437,1878.66,INR,Corporate Card,Monitor stands for Engineering team - Project Titan,Pending
+TXN-2026370,2026-04-05,Victor Luthra,Product Engineering,PRJ-ALPHA,Indigo Airlines,Travel,12102,2178.36,INR,Personal Card,Cab from airport to hotel - Q3 Sales Kickoff,Approved
+TXN-2026006,2026-04-14,Januja Jayaraman,Operations,PRJ-GAMMA,HP India,Office Supplies,2013,362.34,INR,Personal Card,Stationery and printing supplies for Marketing,Approved
+TXN-2026033,2026-04-20,Kalpit Sule,Financial Planning,PRJ-DELTA,Urban Ladder,Office Supplies,2836,510.48,INR,Personal Card,Stationery and printing supplies for Marketing,Pending
+TXN-2026020,2026-03-31,Gaurang Khalsa,Financial Planning,PRJ-DELTA,Zoom Video Communications,Software,39234,7062.12,INR,Corporate Card,Annual license renewal for development tools,Approved
+TXN-2026339,2026-04-17,Chaitanya Kulkarni,Brand Marketing,CORP-GEN,Taj Mahal Hotel - Dining,Meals,7054,1269.72,INR,Direct Bill,Team lunch for project milestone celebration,Pending
+TXN-2026254,2026-03-25,Lucky Jayaraman,Legal & Compliance,CORP-GEN,Ola Cabs,Travel,12441,2239.38,INR,Direct Bill,Cab from airport to hotel - Q3 Sales Kickoff,Approved
+TXN-2026267,2026-04-23,Aradhana Manda,Product Engineering,PRJ-ALPHA,Zomato for Business,Meals,6646,1196.28,INR,Corporate Card,Working lunch during weekend deployment,Approved
+TXN-2026455,2026-03-31,Max Swaminathan,Product Engineering,PRJ-DELTA,Urban Ladder,Office Supplies,9752,1755.36,INR,Direct Bill,Stationery and printing supplies for Marketing,Approved
+TXN-2026262,2026-04-06,Wyatt Palla,Product Engineering,PRJ-ALPHA,Staples,Office Supplies,3583,644.94,INR,Cash,Ergonomic chairs for new joiners,Pending
+TXN-2026009,2026-04-09,Hemang Bail,Financial Planning,PRJ-BETA,GitHub Enterprise,Software,43114,7760.52,INR,Direct Bill,Monthly subscription for team collaboration,Approved
+TXN-2026200,2026-03-26,Waida Kothari,Operations,PRJ-BETA,MakeMyTrip Business,Travel,14985,2697.3,INR,Cash,Intercity train travel for branch audit - Project Titan,Approved
+TXN-2026335,2026-03-16,Charvi Gour,Talent Acquisition,CORP-GEN,Swiggy Corporate,Meals,4663,839.34,INR,Direct Bill,Dinner with potential client from ABC Corp,Approved
+TXN-2026319,2026-03-18,Nidhi Bera,Talent Acquisition,PRJ-DELTA,Taj Mahal Hotel - Dining,Meals,3578,644.04,INR,Personal Card,Coffee and snacks for departmental brainstorming,Pending
+TXN-2026174,2026-03-29,Xavier Kalla,Product Engineering,PRJ-BETA,Air India,Travel,12154,2187.72,INR,Cash,Flight to Bangalore for client meeting,Approved
+VIOL-P-9,2026-04-03,Chameli Mitra,Legal & Compliance,CORP-GEN,Gold Gym Membership,Meals,25000,4500.0,INR,Corporate Card,Annual Gym subscription,Pending
+TXN-2026079,2026-04-17,Veer Barman,Brand Marketing,PRJ-ALPHA,Staples,Office Supplies,9923,1786.14,INR,Direct Bill,Ergonomic chairs for new joiners,Pending
+VIOL-P-8,2026-04-05,Jeevika Korpal,Legal & Compliance,CORP-GEN,Lenskart Personal,Office Supplies,8000,1440.0,INR,Corporate Card,Contact lenses and sunglasses,Pending
+TXN-2026394,2026-03-17,Gaurangi Halder,Global Sales,PRJ-GAMMA,Dell Technologies,Office Supplies,10861,1954.98,INR,Personal Card,Stationery and printing supplies for Marketing - Project Beta,Pending
+TXN-2026432,2026-04-15,Chanakya Kari,Operations,PRJ-ALPHA,Social Offline,Meals,6957,1252.26,INR,Corporate Card,Team lunch for project milestone celebration,Approved
+TXN-2026274,2026-03-13,Megha Gour,Operations,PRJ-ALPHA,Staples,Office Supplies,2762,497.16,INR,Cash,Laptop accessories (chargers and mice),Approved
+TXN-2026233,2026-03-19,Niharika Gala,Operations,PRJ-DELTA,HP India,Office Supplies,5307,955.26,INR,Personal Card,Ergonomic chairs for new joiners,Pending
+TXN-2026077,2026-04-10,Januja Krish,Operations,PRJ-DELTA,HP India,Office Supplies,14521,2613.78,INR,Personal Card,Monitor stands for Engineering team,Approved
+TXN-2026005,2026-03-22,Dalaja Chakrabarti,Product Engineering,PRJ-ALPHA,Zomato for Business,Meals,2848,512.64,INR,Direct Bill,Overtime dinner for finance team,Approved
+TXN-2026245,2026-03-24,Ikbal Garde,Financial Planning,PRJ-ALPHA,Amazon Business India,Office Supplies,9382,1688.76,INR,Direct Bill,Laptop accessories (chargers and mice),Approved
+TXN-2026292,2026-04-12,Aahana Choudhury,Operations,PRJ-DELTA,Lenskart (Corporate Eye Check),Office Supplies,7352,1323.36,INR,Personal Card,Stationery and printing supplies for Marketing,Approved
+TXN-2026086,2026-03-24,Vihaan Kala,Global Sales,CORP-GEN,Staples,Office Supplies,6030,1085.4,INR,Personal Card,Ergonomic chairs for new joiners,Pending
+TXN-2026460,2026-03-30,Advay Hegde,Brand Marketing,PRJ-ALPHA,Taj Hotels,Travel,4530,815.4,INR,Corporate Card,Flight to Bangalore for client meeting,Approved
+TXN-2026234,2026-04-17,Amrita Thaman,Talent Acquisition,PRJ-BETA,Air India,Travel,9293,1672.74,INR,Direct Bill,Accommodation for 2 nights - Tech Conference,Pending
+TXN-2026215,2026-04-17,Yashoda Chawla,Financial Planning,PRJ-ALPHA,Uber India,Travel,14420,2595.6,INR,Personal Card,Accommodation for 2 nights - Tech Conference - Project Gamma,Approved
+TXN-2026048,2026-04-05,Vrinda Rout,Financial Planning,CORP-GEN,HP India,Office Supplies,7368,1326.24,INR,Cash,Monitor stands for Engineering team - Project Gamma,Approved
+TXN-2026396,2026-03-18,Anamika Buch,Legal & Compliance,PRJ-BETA,Lenskart (Corporate Eye Check),Office Supplies,10272,1848.96,INR,Personal Card,"Breakroom supplies (tea, coffee, snacks)",Approved
+TXN-2026405,2026-03-28,Kalpit Bal,Global Sales,PRJ-ALPHA,Uber India,Travel,9704,1746.72,INR,Corporate Card,Auto-rickshaw reimbursement for local commute,Pending
+TXN-2026263,2026-04-16,Triya Bedi,Global Sales,PRJ-GAMMA,Atlassian Jira,Software,26328,4739.04,INR,Cash,Cloud infrastructure hosting for production environment,Pending
+TXN-2026119,2026-04-13,Shaurya Tripathi,Brand Marketing,PRJ-ALPHA,Dell Technologies,Office Supplies,13882,2498.76,INR,Corporate Card,"Breakroom supplies (tea, coffee, snacks)",Approved
+TXN-2026338,2026-04-06,Raagini Khurana,Product Engineering,PRJ-DELTA,Zomato for Business,Meals,12393,2230.74,INR,Corporate Card,Overtime dinner for finance team,Approved
+TXN-2026188,2026-04-20,Naksh Tara,Financial Planning,CORP-GEN,Haldiram's,Meals,742,133.56,INR,Personal Card,Team lunch for project milestone celebration - Project Gamma,Approved
+TXN-2026341,2026-04-11,Udyati Narang,Global Sales,PRJ-ALPHA,Datadog Monitoring,Software,9889,1780.02,INR,Personal Card,Cloud infrastructure hosting for production environment,Approved
+TXN-2026344,2026-03-29,Tanay Sengupta,Financial Planning,CORP-GEN,Haldiram's,Meals,2705,486.9,INR,Cash,Overtime dinner for finance team - Project Titan,Pending
+VIOL-P-5,2026-04-02,Harrison Bali,Legal & Compliance,CORP-GEN,BookMyShow,Travel,2400,432.0,INR,Corporate Card,Tickets for weekend movie,Pending
+TXN-2026257,2026-04-15,Ira Thaker,Global Sales,CORP-GEN,HP India,Office Supplies,10206,1837.08,INR,Personal Card,Laptop accessories (chargers and mice) - Project Gamma,Approved
+TXN-2026120,2026-04-21,Naveen Kara,Global Sales,CORP-GEN,Taj Mahal Hotel - Dining,Meals,2529,455.22,INR,Corporate Card,Overtime dinner for finance team,Approved
+TXN-2026466,2026-04-13,Wishi Garg,Product Engineering,CORP-GEN,Air India,Travel,6324,1138.32,INR,Direct Bill,Flight to Bangalore for client meeting,Approved
+TXN-2026255,2026-03-30,Ekapad Verma,Financial Planning,PRJ-ALPHA,Atlassian Jira,Software,6869,1236.42,INR,Direct Bill,Cloud infrastructure hosting for production environment,Approved
+TXN-2026157,2026-04-17,Kabir Khurana,Product Engineering,PRJ-DELTA,GitHub Enterprise,Software,34113,6140.34,INR,Personal Card,Security suite subscription for employee laptops,Approved
+TXN-2026070,2026-03-17,Udyati Pall,Operations,CORP-GEN,Staples,Office Supplies,2988,537.84,INR,Personal Card,Monitor stands for Engineering team,Approved
+TXN-2026456,2026-03-16,Darika Sem,Financial Planning,CORP-GEN,HP India,Office Supplies,6699,1205.82,INR,Direct Bill,Stationery and printing supplies for Marketing,Pending
+TXN-2026302,2026-04-18,Manbir Mitter,Global Sales,PRJ-BETA,Urban Ladder,Office Supplies,6498,1169.64,INR,Corporate Card,Laptop accessories (chargers and mice) - Project Titan,Pending
+TXN-2026163,2026-03-30,Noah Varughese,Legal & Compliance,PRJ-GAMMA,Atlassian Jira,Software,39016,7022.88,INR,Corporate Card,Cloud infrastructure hosting for production environment - Project Alpha,Approved
+TXN-2026092,2026-03-10,Jagvi Srinivas,Financial Planning,PRJ-BETA,Taj Hotels,Travel,9693,1744.74,INR,Corporate Card,Intercity train travel for branch audit,Approved
+TXN-2026444,2026-04-08,Darsh Sem,Talent Acquisition,CORP-GEN,Haldiram's,Meals,1100,198.0,INR,Personal Card,Coffee and snacks for departmental brainstorming,Approved
+TXN-2026011,2026-04-18,Neel Saran,Legal & Compliance,PRJ-ALPHA,MakeMyTrip Business,Travel,14745,2654.1,INR,Direct Bill,Auto-rickshaw reimbursement for local commute,Approved
+TXN-2026442,2026-04-11,Omaja Khalsa,Brand Marketing,PRJ-ALPHA,Urban Ladder,Office Supplies,2935,528.3,INR,Cash,Laptop accessories (chargers and mice),Pending
+TXN-2026398,2026-04-09,Gayathri Atwal,Operations,CORP-GEN,Haldiram's,Meals,13929,2507.22,INR,Direct Bill,Coffee and snacks for departmental brainstorming - Project Titan,Approved
+TXN-2026128,2026-03-30,Champak Ganesh,Global Sales,PRJ-ALPHA,Dell Technologies,Office Supplies,5070,912.6,INR,Personal Card,"Breakroom supplies (tea, coffee, snacks)",Approved
+TXN-2026193,2026-04-03,Guneet Borde,Global Sales,PRJ-GAMMA,Taj Mahal Hotel - Dining,Meals,2993,538.74,INR,Direct Bill,Coffee and snacks for departmental brainstorming,Approved
+TXN-2026461,2026-04-05,Bhavini Buch,Brand Marketing,PRJ-ALPHA,MakeMyTrip Business,Travel,10581,1904.58,INR,Cash,Auto-rickshaw reimbursement for local commute,Approved
+TXN-2026081,2026-03-19,Shivani Sarkar,Financial Planning,PRJ-DELTA,AWS Cloud Services,Software,25474,4585.32,INR,Direct Bill,Monthly subscription for team collaboration - Project Beta,Approved
+TXN-2026056,2026-03-24,Darsh Kumer,Product Engineering,PRJ-GAMMA,Taj Mahal Hotel - Dining,Meals,13192,2374.56,INR,Direct Bill,Coffee and snacks for departmental brainstorming - Project Alpha,Pending
+TXN-2026232,2026-03-31,Maanav Khanna,Financial Planning,PRJ-BETA,Marriott International,Travel,12409,2233.62,INR,Direct Bill,Accommodation for 2 nights - Tech Conference - Project Beta,Approved
+TXN-2026047,2026-04-11,Chaman Bhakta,Global Sales,PRJ-ALPHA,Uber India,Travel,14645,2636.1,INR,Corporate Card,Accommodation for 2 nights - Tech Conference - Project Alpha,Pending
+TXN-2026150,2026-03-12,Ekaraj Tella,Talent Acquisition,CORP-GEN,HP India,Office Supplies,6738,1212.84,INR,Direct Bill,Stationery and printing supplies for Marketing - Project Alpha,Approved
+TXN-2026027,2026-04-13,Tripti Prashad,Global Sales,PRJ-BETA,Zomato for Business,Meals,5821,1047.78,INR,Personal Card,Working lunch during weekend deployment,Approved
+TXN-2026084,2026-04-18,Yash Verma,Financial Planning,PRJ-DELTA,Staples,Office Supplies,996,179.28,INR,Corporate Card,"Breakroom supplies (tea, coffee, snacks)",Approved
+TXN-2026069,2026-04-14,Deepa Gupta,Product Engineering,PRJ-DELTA,Social Offline,Meals,10301,1854.18,INR,Corporate Card,Working lunch during weekend deployment,Approved
+TXN-2026386,2026-04-04,Aishani Kale,Talent Acquisition,PRJ-BETA,Dell Technologies,Office Supplies,8137,1464.66,INR,Cash,Monitor stands for Engineering team - Project Beta,Pending
+TXN-2026144,2026-03-16,Elijah Anand,Global Sales,PRJ-GAMMA,Air India,Travel,4932,887.76,INR,Personal Card,Cab from airport to hotel - Q3 Sales Kickoff,Pending
+TXN-2026203,2026-04-21,Turvi Mannan,Brand Marketing,PRJ-DELTA,Indigo Airlines,Travel,7087,1275.66,INR,Direct Bill,Flight to Bangalore for client meeting,Approved
+TXN-2026458,2026-04-01,Maya Barad,Brand Marketing,PRJ-GAMMA,Marriott International,Travel,12338,2220.84,INR,Corporate Card,Accommodation for 2 nights - Tech Conference,Pending
+TXN-2026297,2026-04-14,Tara Sastry,Global Sales,PRJ-GAMMA,Indigo Airlines,Travel,13547,2438.46,INR,Personal Card,Intercity train travel for branch audit,Approved
+TXN-2026388,2026-03-30,Irya Chand,Product Engineering,PRJ-GAMMA,Lenskart (Corporate Eye Check),Office Supplies,7899,1421.82,INR,Direct Bill,Laptop accessories (chargers and mice) - Project Gamma,Approved
+TXN-2026251,2026-04-19,Zansi Jayaraman,Legal & Compliance,PRJ-BETA,Uber India,Travel,10281,1850.58,INR,Direct Bill,Cab from airport to hotel - Q3 Sales Kickoff,Pending
+TXN-2026065,2026-03-11,Chanakya Jayaraman,Operations,CORP-GEN,Slack Technologies,Software,40827,7348.86,INR,Direct Bill,Annual license renewal for development tools - Project Titan,Approved
+TXN-2026159,2026-04-03,Tanmayi Mishra,Talent Acquisition,CORP-GEN,Zoom Video Communications,Software,19309,3475.62,INR,Corporate Card,API usage fees for third-party integrations,Approved
+TXN-2026342,2026-03-30,Tanvi Sagar,Financial Planning,PRJ-DELTA,Taj Mahal Hotel - Dining,Meals,2247,404.46,INR,Direct Bill,Overtime dinner for finance team - Project Titan,Pending
+TXN-2026382,2026-03-29,Aradhana Mohanty,Product Engineering,CORP-GEN,GitHub Enterprise,Software,15476,2785.68,INR,Personal Card,API usage fees for third-party integrations - Project Alpha,Pending
+TXN-2026168,2026-03-23,Chandresh Walia,Global Sales,PRJ-BETA,Taj Mahal Hotel - Dining,Meals,8553,1539.54,INR,Cash,Team lunch for project milestone celebration,Approved
+TXN-2026017,2026-04-01,Chakradhar Kade,Talent Acquisition,PRJ-BETA,Amazon Business India,Office Supplies,14971,2694.78,INR,Direct Bill,Monitor stands for Engineering team,Approved
+TXN-2026102,2026-04-07,Saksham Tiwari,Financial Planning,PRJ-GAMMA,Taj Mahal Hotel - Dining,Meals,13310,2395.8,INR,Personal Card,Overtime dinner for finance team,Approved
+VIOL-P-3,2026-03-30,Bishakha Sahota,Financial Planning,CORP-GEN,PlayStation Store,Software,5000,900.0,INR,Corporate Card,PS Plus Annual Membership,Pending
+TXN-2026230,2026-03-20,Faris Khalsa,Financial Planning,PRJ-DELTA,Dell Technologies,Office Supplies,4297,773.46,INR,Corporate Card,"Breakroom supplies (tea, coffee, snacks)",Approved
+TXN-2026424,2026-04-09,Ekaraj D’Alia,Financial Planning,CORP-GEN,Blue Tokai Coffee Roasters,Meals,7263,1307.34,INR,Direct Bill,Working lunch during weekend deployment,Approved
+TXN-2026443,2026-03-10,Dakshesh Bhat,Financial Planning,CORP-GEN,MakeMyTrip Business,Travel,1306,235.08,INR,Direct Bill,Cab from airport to hotel - Q3 Sales Kickoff - Project Titan,Pending
+TXN-2026463,2026-03-10,Upadhriti Natarajan,Talent Acquisition,PRJ-ALPHA,Dell Technologies,Office Supplies,11513,2072.34,INR,Cash,Ergonomic chairs for new joiners - Project Titan,Pending
+TXN-2026061,2026-04-02,Azad Ravel,Operations,CORP-GEN,AWS Cloud Services,Software,16766,3017.88,INR,Cash,Annual license renewal for development tools,Approved
+TXN-2026064,2026-03-21,Eshana Jain,Talent Acquisition,CORP-GEN,Taj Mahal Hotel - Dining,Meals,11336,2040.48,INR,Personal Card,Working lunch during weekend deployment - Project Gamma,Pending
+TXN-2026371,2026-03-24,Lakshit Walla,Product Engineering,CORP-GEN,GitHub Enterprise,Software,33812,6086.16,INR,Corporate Card,Cloud infrastructure hosting for production environment,Pending
+TXN-2026220,2026-03-25,Krishna Gera,Financial Planning,PRJ-DELTA,Haldiram's,Meals,2360,424.8,INR,Cash,Working lunch during weekend deployment,Approved
+TXN-2026368,2026-04-08,Saksham Ghosh,Legal & Compliance,PRJ-ALPHA,Staples,Office Supplies,9824,1768.32,INR,Cash,Stationery and printing supplies for Marketing,Approved
+TXN-2026340,2026-03-12,Raagini Pai,Financial Planning,PRJ-GAMMA,Amazon Business India,Office Supplies,8156,1468.08,INR,Cash,"Breakroom supplies (tea, coffee, snacks) - Project Titan",Approved
+TXN-2026222,2026-04-02,Nihal Yogi,Product Engineering,PRJ-DELTA,Uber India,Travel,4052,729.36,INR,Corporate Card,Auto-rickshaw reimbursement for local commute,Approved
+TXN-2026337,2026-04-23,Sai Oza,Product Engineering,CORP-GEN,Indigo Airlines,Travel,5906,1063.08,INR,Cash,Cab from airport to hotel - Q3 Sales Kickoff,Approved
+TXN-2026066,2026-03-28,Aradhana Sampath,Operations,PRJ-ALPHA,Dell Technologies,Office Supplies,4415,794.7,INR,Cash,Laptop accessories (chargers and mice),Pending
+TXN-2026252,2026-04-11,Maya Ganguly,Financial Planning,PRJ-BETA,GitHub Enterprise,Software,34141,6145.38,INR,Corporate Card,Cloud infrastructure hosting for production environment,Pending
+TXN-2026068,2026-04-10,Nitara Iyengar,Financial Planning,CORP-GEN,Taj Mahal Hotel - Dining,Meals,4277,769.86,INR,Corporate Card,Team lunch for project milestone celebration,Pending
+VIOL-U-0,2026-04-03 02:57:10,Mugdha Viswanathan,Global Sales,CORP-GEN,Uber India,Travel,1926,96.3,INR,Personal Card,Cab ride from night club area back home,Pending
+TXN-2026422,2026-03-18,Anita Bansal,Brand Marketing,PRJ-BETA,Microsoft Azure,Software,40721,7329.78,INR,Cash,API usage fees for third-party integrations,Approved
+TXN-2026441,2026-03-21,Chasmum Anand,Talent Acquisition,PRJ-DELTA,Dell Technologies,Office Supplies,1607,289.26,INR,Personal Card,"Breakroom supplies (tea, coffee, snacks)",Approved
+TXN-2026273,2026-03-28,Baljiwan Buch,Product Engineering,PRJ-ALPHA,Zoom Video Communications,Software,30447,5480.46,INR,Direct Bill,API usage fees for third-party integrations,Pending
+TXN-2026272,2026-04-08,Geetika Arora,Brand Marketing,PRJ-ALPHA,Urban Ladder,Office Supplies,13145,2366.1,INR,Personal Card,"Breakroom supplies (tea, coffee, snacks)",Approved
+VIOL-U-1,2026-04-17 03:09:10,Sai Reddy,Talent Acquisition,CORP-GEN,Uber India,Travel,2111,105.55,INR,Personal Card,Cab ride from night club area back home,Pending
+TXN-2026142,2026-04-04,Diya Soman,Global Sales,PRJ-ALPHA,Uber India,Travel,11588,2085.84,INR,Personal Card,Flight to Bangalore for client meeting - Project Alpha,Approved
+TXN-2026063,2026-03-30,Abdul Buch,Operations,PRJ-GAMMA,Uber India,Travel,4379,788.22,INR,Corporate Card,Auto-rickshaw reimbursement for local commute - Project Titan,Approved
+VIOL-P-4,2026-04-04,Anmol Chana,Legal & Compliance,CORP-GEN,Apple App Store,Software,1500,270.0,INR,Corporate Card,In-app purchases for Candy Crush,Pending
+TXN-2026347,2026-03-29,Netra Dash,Global Sales,PRJ-DELTA,AWS Cloud Services,Software,37423,6736.14,INR,Corporate Card,Security suite subscription for employee laptops - Project Gamma,Pending
+TXN-2026331,2026-04-23,Aarush De,Operations,CORP-GEN,Blue Tokai Coffee Roasters,Meals,3291,592.38,INR,Direct Bill,Team lunch for project milestone celebration,Pending
+TXN-2026091,2026-04-11,Luke Sidhu,Financial Planning,PRJ-GAMMA,Zoom Video Communications,Software,24928,4487.04,INR,Cash,API usage fees for third-party integrations,Pending
+TXN-2026270,2026-03-22,Neelima Bedi,Global Sales,PRJ-ALPHA,Taj Hotels,Travel,1584,285.12,INR,Direct Bill,Auto-rickshaw reimbursement for local commute,Approved
+TXN-2026357,2026-04-11,Baljiwan Karpe,Talent Acquisition,PRJ-ALPHA,HP India,Office Supplies,1923,346.14,INR,Corporate Card,Stationery and printing supplies for Marketing - Project Titan,Approved
+TXN-2026075,2026-04-08,Ekta Jayaraman,Product Engineering,PRJ-DELTA,Haldiram's,Meals,4468,804.24,INR,Corporate Card,Coffee and snacks for departmental brainstorming - Project Alpha,Approved
+TXN-2026155,2026-04-21,Frederick Tiwari,Product Engineering,PRJ-BETA,MakeMyTrip Business,Travel,5985,1077.3,INR,Direct Bill,Flight to Bangalore for client meeting - Project Beta,Pending
+TXN-2026322,2026-04-11,David Sura,Talent Acquisition,PRJ-BETA,Uber India,Travel,944,169.92,INR,Personal Card,Accommodation for 2 nights - Tech Conference,Approved
+TXN-2026113,2026-04-15,Nikita Gopal,Legal & Compliance,PRJ-ALPHA,Taj Mahal Hotel - Dining,Meals,8791,1582.38,INR,Cash,Team lunch for project milestone celebration,Pending
+TXN-2026449,2026-04-07,Raksha Acharya,Global Sales,PRJ-GAMMA,Urban Ladder,Office Supplies,11160,2008.8,INR,Corporate Card,Ergonomic chairs for new joiners,Approved
+TXN-2026384,2026-03-19,Anirudh Singhal,Global Sales,PRJ-ALPHA,Blue Tokai Coffee Roasters,Meals,354,63.72,INR,Corporate Card,Coffee and snacks for departmental brainstorming,Approved
+TXN-2026040,2026-03-27,Jeremiah Brar,Financial Planning,PRJ-GAMMA,Amazon Business India,Office Supplies,6917,1245.06,INR,Personal Card,Stationery and printing supplies for Marketing - Project Alpha,Pending
+TXN-2026367,2026-04-21,Osha Bansal,Talent Acquisition,PRJ-DELTA,Blue Tokai Coffee Roasters,Meals,13380,2408.4,INR,Cash,Working lunch during weekend deployment - Project Beta,Pending
+TXN-2026434,2026-03-29,Manthan Tella,Talent Acquisition,PRJ-BETA,Taj Hotels,Travel,14867,2676.06,INR,Cash,Auto-rickshaw reimbursement for local commute,Pending
+TXN-2026439,2026-04-01,Falan Anand,Brand Marketing,PRJ-GAMMA,Microsoft Azure,Software,7726,1390.68,INR,Cash,API usage fees for third-party integrations,Pending
+TXN-2026100,2026-03-10,Farhan Mangat,Talent Acquisition,PRJ-ALPHA,Marriott International,Travel,6976,1255.68,INR,Corporate Card,Auto-rickshaw reimbursement for local commute,Approved
+TXN-2026448,2026-03-14,Darpan Merchant,Legal & Compliance,PRJ-ALPHA,Amazon Business India,Office Supplies,8550,1539.0,INR,Personal Card,Monitor stands for Engineering team,Approved
+TXN-2026217,2026-04-08,Odika Balakrishnan,Global Sales,PRJ-ALPHA,Urban Ladder,Office Supplies,3603,648.54,INR,Direct Bill,Monitor stands for Engineering team - Project Gamma,Approved
+VIOL-M-2,2026-04-21,Atharv Mutti,Product Engineering,CORP-GEN,Fine Dining & Spirits,Meals,7713,1388.34,INR,Corporate Card,Team dinner at expensive rooftop bar (Policy limit ₹2000),Pending
+TXN-2026213,2026-04-10,Triveni Narula,Financial Planning,CORP-GEN,GitHub Enterprise,Software,17584,3165.12,INR,Corporate Card,Security suite subscription for employee laptops,Approved
+VIOL-M-0,2026-04-12,Shivani Gala,Legal & Compliance,PRJ-BETA,Fine Dining & Spirits,Meals,11582,2084.76,INR,Corporate Card,Team dinner at expensive rooftop bar (Policy limit ₹2000),Pending
+TXN-2026374,2026-04-18,Patrick Keer,Brand Marketing,CORP-GEN,Datadog Monitoring,Software,14560,2620.8,INR,Corporate Card,API usage fees for third-party integrations,Pending
+VIOL-P-1,2026-04-08,Ekbal Doctor,Operations,CORP-GEN,Netflix India,Software,799,143.82,INR,Corporate Card,Premium Monthly Subscription,Pending
+TXN-2026145,2026-03-21,Gunbir Singhal,Financial Planning,PRJ-GAMMA,Air India,Travel,9450,1701.0,INR,Cash,Flight to Bangalore for client meeting - Project Beta,Approved
+TXN-2026135,2026-04-14,Nathaniel Vig,Legal & Compliance,PRJ-DELTA,Zoom Video Communications,Software,37787,6801.66,INR,Personal Card,API usage fees for third-party integrations,Pending
+TXN-2026014,2026-03-14,Urvi Nigam,Product Engineering,PRJ-GAMMA,Atlassian Jira,Software,17878,3218.04,INR,Personal Card,Security suite subscription for employee laptops,Approved
+VIOL-M-1,2026-04-13,Sanya Pall,Operations,PRJ-ALPHA,Fine Dining & Spirits,Meals,8569,1542.42,INR,Corporate Card,Team dinner at expensive rooftop bar (Policy limit ₹2000),Pending
+TXN-2026350,2026-03-29,Tanveer Ray,Talent Acquisition,PRJ-GAMMA,Air India,Travel,6587,1185.66,INR,Cash,Auto-rickshaw reimbursement for local commute,Approved
+TXN-2026327,2026-04-17,Adweta Choudhry,Product Engineering,CORP-GEN,HP India,Office Supplies,10711,1927.98,INR,Corporate Card,"Breakroom supplies (tea, coffee, snacks)",Approved
+TXN-2026107,2026-03-21,Thomas Atwal,Brand Marketing,PRJ-ALPHA,Zomato for Business,Meals,4873,877.14,INR,Personal Card,Working lunch during weekend deployment - Project Titan,Pending
+TXN-2026007,2026-03-14,Gaurangi Raval,Global Sales,CORP-GEN,Blue Tokai Coffee Roasters,Meals,14480,2606.4,INR,Direct Bill,Working lunch during weekend deployment,Approved
+TXN-2026436,2026-04-23,Chandani Maharaj,Global Sales,PRJ-DELTA,Social Offline,Meals,13114,2360.52,INR,Personal Card,Coffee and snacks for departmental brainstorming,Approved
+TXN-2026450,2026-04-08,Vyanjana Pingle,Legal & Compliance,PRJ-DELTA,Uber India,Travel,11945,2150.1,INR,Direct Bill,Intercity train travel for branch audit,Approved
+VIOL-V-2,2026-04-10,Mitesh Gulati,Brand Marketing,CORP-GEN,Croma Electronics,Office Supplies,80784,14541.12,INR,Corporate Card,,Pending
+TXN-2026042,2026-03-23,Anamika Dey,Legal & Compliance,PRJ-BETA,Social Offline,Meals,10335,1860.3,INR,Cash,Working lunch during weekend deployment,Pending
+TXN-2026137,2026-04-18,Abhimanyu Sastry,Product Engineering,PRJ-BETA,Zoom Video Communications,Software,44276,7969.68,INR,Cash,API usage fees for third-party integrations - Project Beta,Pending
+TXN-2026239,2026-04-10,Sachi Jhaveri,Legal & Compliance,PRJ-DELTA,Taj Hotels,Travel,10379,1868.22,INR,Direct Bill,Cab from airport to hotel - Q3 Sales Kickoff,Approved
+TXN-2026433,2026-03-15,Balendra Rau,Global Sales,PRJ-BETA,Zomato for Business,Meals,4662,839.16,INR,Cash,Working lunch during weekend deployment,Approved
+TXN-2026288,2026-03-22,Ucchal Morar,Operations,PRJ-ALPHA,Datadog Monitoring,Software,33868,6096.24,INR,Corporate Card,Monthly subscription for team collaboration - Project Titan,Pending
+TXN-2026207,2026-03-19,Nikita Sandhu,Operations,PRJ-BETA,Amazon Business India,Office Supplies,2380,428.4,INR,Corporate Card,"Breakroom supplies (tea, coffee, snacks) - Project Beta",Approved
+TXN-2026346,2026-03-27,Leena Krishnan,Financial Planning,PRJ-BETA,MakeMyTrip Business,Travel,5841,1051.38,INR,Cash,Auto-rickshaw reimbursement for local commute,Pending
+TXN-2026229,2026-04-09,Damyanti Kothari,Legal & Compliance,PRJ-ALPHA,Indigo Airlines,Travel,3617,651.06,INR,Cash,Cab from airport to hotel - Q3 Sales Kickoff,Approved
+TXN-2026060,2026-03-28,Gaurav Desai,Operations,PRJ-DELTA,Taj Hotels,Travel,8848,1592.64,INR,Personal Card,Flight to Bangalore for client meeting - Project Alpha,Approved
+TXN-2026309,2026-04-07,Dhruv Handa,Legal & Compliance,PRJ-GAMMA,Swiggy Corporate,Meals,3065,551.7,INR,Direct Bill,Overtime dinner for finance team - Project Titan,Approved
+TXN-2026206,2026-03-31,Hemangini Seshadri,Legal & Compliance,PRJ-BETA,Taj Mahal Hotel - Dining,Meals,6152,1107.36,INR,Direct Bill,Coffee and snacks for departmental brainstorming - Project Titan,Pending
+TXN-2026416,2026-04-01,Henry Deshpande,Operations,PRJ-DELTA,Indigo Airlines,Travel,7438,1338.84,INR,Corporate Card,Cab from airport to hotel - Q3 Sales Kickoff - Project Beta,Pending
+TXN-2026166,2026-04-15,Nitesh Amble,Operations,CORP-GEN,Uber India,Travel,3784,681.12,INR,Cash,Intercity train travel for branch audit,Approved
+TXN-2026161,2026-04-23,Mugdha Thakkar,Global Sales,PRJ-DELTA,Zoom Video Communications,Software,41579,7484.22,INR,Cash,API usage fees for third-party integrations - Project Gamma,Pending
+TXN-2026010,2026-03-25,Jacob Srivastava,Financial Planning,PRJ-BETA,Marriott International,Travel,4319,777.42,INR,Cash,Cab from airport to hotel - Q3 Sales Kickoff - Project Alpha,Approved
+TXN-2026129,2026-03-29,Abhiram Merchant,Product Engineering,PRJ-DELTA,Haldiram's,Meals,9480,1706.4,INR,Corporate Card,Overtime dinner for finance team - Project Beta,Pending
+TXN-2026156,2026-04-09,Advaith Bhatia,Talent Acquisition,CORP-GEN,Haldiram's,Meals,9809,1765.62,INR,Cash,Working lunch during weekend deployment,Pending
+TXN-2026248,2026-03-14,Dominic Srinivas,Brand Marketing,PRJ-GAMMA,Zomato for Business,Meals,11097,1997.46,INR,Corporate Card,Working lunch during weekend deployment,Approved
+VIOL-P-0,2026-04-13,Manan Bhardwaj,Financial Planning,CORP-GEN,Steam Games,Software,4500,810.0,INR,Corporate Card,Purchase of Elden Ring and DLC,Pending
+TXN-2026192,2026-04-01,Noah Pall,Global Sales,PRJ-DELTA,Air India,Travel,11680,2102.4,INR,Cash,Intercity train travel for branch audit - Project Alpha,Approved
+TXN-2026387,2026-03-16,Nidra Grover,Global Sales,PRJ-DELTA,Taj Mahal Hotel - Dining,Meals,6037,1086.66,INR,Personal Card,Coffee and snacks for departmental brainstorming,Approved
+TXN-2026179,2026-03-14,Damini Thakkar,Product Engineering,PRJ-ALPHA,Zomato for Business,Meals,12916,2324.88,INR,Cash,Coffee and snacks for departmental brainstorming,Approved
+TXN-2026095,2026-04-08,Lohit Biswas,Product Engineering,PRJ-GAMMA,GitHub Enterprise,Software,14976,2695.68,INR,Corporate Card,Cloud infrastructure hosting for production environment,Pending
+VIOL-U-4,2026-04-19 03:23:10,Netra Boase,Brand Marketing,CORP-GEN,Uber India,Travel,1640,82.0,INR,Personal Card,Cab ride from night club area back home,Pending
+TXN-2026221,2026-04-05,Harrison Devan,Financial Planning,PRJ-BETA,Slack Technologies,Software,22240,4003.2,INR,Direct Bill,Security suite subscription for employee laptops - Project Beta,Approved
+TXN-2026147,2026-03-16,William Tata,Brand Marketing,PRJ-GAMMA,Taj Mahal Hotel - Dining,Meals,1807,325.26,INR,Personal Card,Dinner with potential client from ABC Corp,Approved
+TXN-2026427,2026-04-17,Dakshesh Sarkar,Brand Marketing,PRJ-BETA,Taj Hotels,Travel,11601,2088.18,INR,Corporate Card,Auto-rickshaw reimbursement for local commute,Approved
+TXN-2026140,2026-03-18,Gavin Vaidya,Legal & Compliance,PRJ-BETA,HP India,Office Supplies,11476,2065.68,INR,Direct Bill,Laptop accessories (chargers and mice),Approved
+TXN-2026180,2026-04-15,Jalsa Bose,Legal & Compliance,PRJ-ALPHA,Staples,Office Supplies,3778,680.04,INR,Cash,Stationery and printing supplies for Marketing,Pending
+TXN-2026304,2026-04-22,Gavin Setty,Operations,PRJ-ALPHA,Blue Tokai Coffee Roasters,Meals,13128,2363.04,INR,Direct Bill,Coffee and snacks for departmental brainstorming - Project Alpha,Pending
+TXN-2026306,2026-04-19,Vidhi Bahri,Legal & Compliance,CORP-GEN,Blue Tokai Coffee Roasters,Meals,4005,720.9,INR,Personal Card,Team lunch for project milestone celebration,Approved
+TXN-2026184,2026-03-30,Jonathan Mammen,Financial Planning,PRJ-DELTA,Haldiram's,Meals,4240,763.2,INR,Corporate Card,Coffee and snacks for departmental brainstorming,Pending
+TXN-2026310,2026-03-31,Nathaniel Dhillon,Product Engineering,PRJ-GAMMA,Staples,Office Supplies,12324,2218.32,INR,Personal Card,Stationery and printing supplies for Marketing,Approved
+TXN-2026282,2026-04-21,Nidra Khurana,Financial Planning,PRJ-BETA,Zoom Video Communications,Software,17177,3091.86,INR,Direct Bill,Security suite subscription for employee laptops - Project Beta,Approved
+TXN-2026303,2026-04-03,Ranveer Bakshi,Product Engineering,PRJ-BETA,Air India,Travel,1809,325.62,INR,Corporate Card,Flight to Bangalore for client meeting,Approved
+TXN-2026329,2026-03-27,Lajita Mahal,Financial Planning,CORP-GEN,Lenskart (Corporate Eye Check),Office Supplies,6235,1122.3,INR,Cash,Stationery and printing supplies for Marketing,Approved
+TXN-2026284,2026-03-28,Netra Chana,Brand Marketing,PRJ-GAMMA,Taj Mahal Hotel - Dining,Meals,3609,649.62,INR,Personal Card,Overtime dinner for finance team,Approved
+TXN-2026406,2026-04-11,Urishilla Virk,Brand Marketing,PRJ-ALPHA,Taj Mahal Hotel - Dining,Meals,5043,907.74,INR,Cash,Overtime dinner for finance team - Project Alpha,Approved
+TXN-2026170,2026-03-26,Lajita Golla,Brand Marketing,PRJ-GAMMA,Zoom Video Communications,Software,33746,6074.28,INR,Direct Bill,Monthly subscription for team collaboration - Project Alpha,Approved
+TXN-2026133,2026-04-22,Bhanumati Patel,Financial Planning,PRJ-ALPHA,Ola Cabs,Travel,11026,1984.68,INR,Cash,Intercity train travel for branch audit - Project Titan,Approved
+TXN-2026015,2026-03-24,Vaishnavi Goswami,Legal & Compliance,PRJ-GAMMA,HP India,Office Supplies,8415,1514.7,INR,Personal Card,Stationery and printing supplies for Marketing,Pending
+TXN-2026149,2026-03-20,Indrajit Balasubramanian,Brand Marketing,PRJ-BETA,Taj Mahal Hotel - Dining,Meals,6820,1227.6,INR,Direct Bill,Coffee and snacks for departmental brainstorming,Approved
+TXN-2026110,2026-03-14,Rachana Kadakia,Financial Planning,PRJ-GAMMA,Lenskart (Corporate Eye Check),Office Supplies,11535,2076.3,INR,Personal Card,Ergonomic chairs for new joiners,Approved
+VIOL-U-2,2026-04-21 01:30:10,Ekapad Doshi,Brand Marketing,CORP-GEN,Uber India,Travel,1921,96.05,INR,Personal Card,Cab ride from night club area back home,Pending
+TXN-2026194,2026-04-02,Bhavna Kothari,Operations,CORP-GEN,Zoom Video Communications,Software,19488,3507.84,INR,Direct Bill,Security suite subscription for employee laptops,Pending
+TXN-2026238,2026-03-25,Qarin Sinha,Brand Marketing,PRJ-DELTA,Air India,Travel,8361,1504.98,INR,Personal Card,Flight to Bangalore for client meeting,Approved
+TXN-2026219,2026-04-05,Widisha Dara,Product Engineering,PRJ-GAMMA,Microsoft Azure,Software,22202,3996.36,INR,Corporate Card,Cloud infrastructure hosting for production environment,Approved
+VIOL-V-6,2026-04-10,Nathaniel Bedi,Brand Marketing,PRJ-BETA,Croma Electronics,Office Supplies,69866,12575.88,INR,Corporate Card,,Pending
+TXN-2026385,2026-03-23,Yuvraj Nadig,Legal & Compliance,PRJ-ALPHA,AWS Cloud Services,Software,19567,3522.06,INR,Personal Card,API usage fees for third-party integrations,Approved
+TXN-2026216,2026-03-29,Devika Toor,Legal & Compliance,PRJ-ALPHA,MakeMyTrip Business,Travel,4077,733.86,INR,Cash,Intercity train travel for branch audit,Approved
+TXN-2026211,2026-04-08,Dhriti Sehgal,Product Engineering,PRJ-ALPHA,Zomato for Business,Meals,6099,1097.82,INR,Corporate Card,Overtime dinner for finance team,Approved
+TXN-2026074,2026-03-12,Wahab Ravi,Talent Acquisition,PRJ-ALPHA,Haldiram's,Meals,5773,1039.14,INR,Corporate Card,Coffee and snacks for departmental brainstorming,Approved
+TXN-2026465,2026-04-08,Yashasvi Narula,Global Sales,CORP-GEN,Taj Mahal Hotel - Dining,Meals,11079,1994.22,INR,Cash,Dinner with potential client from ABC Corp,Approved
+TXN-2026072,2026-03-11,Nimrat Dara,Talent Acquisition,PRJ-DELTA,Marriott International,Travel,1221,219.78,INR,Personal Card,Auto-rickshaw reimbursement for local commute,Pending
+TXN-2026191,2026-04-06,Anika Shan,Global Sales,PRJ-ALPHA,Taj Hotels,Travel,12930,2327.4,INR,Personal Card,Auto-rickshaw reimbursement for local commute - Project Alpha,Pending
+TXN-2026094,2026-03-19,Leela Sha,Brand Marketing,PRJ-ALPHA,Dell Technologies,Office Supplies,1021,183.78,INR,Personal Card,Laptop accessories (chargers and mice),Approved
+TXN-2026377,2026-03-14,Theodore Walia,Global Sales,PRJ-ALPHA,Dell Technologies,Office Supplies,3468,624.24,INR,Cash,Laptop accessories (chargers and mice),Approved
+TXN-2026419,2026-04-17,Tanmayi Chakraborty,Legal & Compliance,CORP-GEN,Indigo Airlines,Travel,6310,1135.8,INR,Corporate Card,Accommodation for 2 nights - Tech Conference,Pending
+TXN-2026231,2026-04-19,Bhavini Kala,Financial Planning,PRJ-ALPHA,Urban Ladder,Office Supplies,8694,1564.92,INR,Personal Card,Laptop accessories (chargers and mice) - Project Titan,Approved
+TXN-2026186,2026-03-15,Raghav Ravel,Product Engineering,PRJ-DELTA,Amazon Business India,Office Supplies,6974,1255.32,INR,Personal Card,Ergonomic chairs for new joiners,Pending
+TXN-2026058,2026-04-23,Chaitaly Murthy,Product Engineering,CORP-GEN,Taj Mahal Hotel - Dining,Meals,3999,719.82,INR,Direct Bill,Team lunch for project milestone celebration - Project Gamma,Approved
+TXN-2026126,2026-04-05,Andrew Gokhale,Brand Marketing,PRJ-DELTA,Staples,Office Supplies,4790,862.2,INR,Corporate Card,"Breakroom supplies (tea, coffee, snacks) - Project Alpha",Pending
+TXN-2026464,2026-04-17,Diya Grewal,Operations,CORP-GEN,GitHub Enterprise,Software,32258,5806.44,INR,Personal Card,Security suite subscription for employee laptops,Approved
+TXN-2026469,2026-03-11,Wazir Divan,Talent Acquisition,CORP-GEN,AWS Cloud Services,Software,25477,4585.86,INR,Direct Bill,Monthly subscription for team collaboration - Project Gamma,Pending
+TXN-2026375,2026-04-12,Rohan Suresh,Legal & Compliance,CORP-GEN,Indigo Airlines,Travel,4128,743.04,INR,Personal Card,Cab from airport to hotel - Q3 Sales Kickoff - Project Alpha,Approved
+TXN-2026324,2026-03-21,Waida Raman,Talent Acquisition,PRJ-ALPHA,Indigo Airlines,Travel,948,170.64,INR,Direct Bill,Accommodation for 2 nights - Tech Conference,Approved
+TXN-2026328,2026-04-21,Chandresh Lata,Global Sales,PRJ-DELTA,Indigo Airlines,Travel,12737,2292.66,INR,Cash,Intercity train travel for branch audit,Pending
+TXN-2026049,2026-04-03,Naksh Khanna,Global Sales,PRJ-DELTA,Indigo Airlines,Travel,3183,572.94,INR,Personal Card,Auto-rickshaw reimbursement for local commute - Project Alpha,Approved
+TXN-2026316,2026-03-31,Anika Bobal,Financial Planning,CORP-GEN,Microsoft Azure,Software,32692,5884.56,INR,Direct Bill,Cloud infrastructure hosting for production environment,Approved
+TXN-2026278,2026-03-27,Aarav Agrawal,Product Engineering,PRJ-ALPHA,Taj Hotels,Travel,8350,1503.0,INR,Corporate Card,Auto-rickshaw reimbursement for local commute,Approved
+TXN-2026154,2026-03-28,Sudiksha Sura,Operations,PRJ-DELTA,Ola Cabs,Travel,756,136.08,INR,Corporate Card,Intercity train travel for branch audit,Approved
+TXN-2026241,2026-04-14,Falguni Hari,Global Sales,PRJ-GAMMA,Zoom Video Communications,Software,7669,1380.42,INR,Direct Bill,API usage fees for third-party integrations,Pending
+TXN-2026078,2026-04-02,Isha Kulkarni,Legal & Compliance,PRJ-DELTA,AWS Cloud Services,Software,38757,6976.26,INR,Direct Bill,Annual license renewal for development tools,Approved
+TXN-2026210,2026-04-08,Pranit Sen,Product Engineering,PRJ-BETA,Haldiram's,Meals,4640,835.2,INR,Corporate Card,Overtime dinner for finance team,Approved
+TXN-2026244,2026-04-19,Ekta Nair,Product Engineering,PRJ-ALPHA,Blue Tokai Coffee Roasters,Meals,7467,1344.06,INR,Personal Card,Coffee and snacks for departmental brainstorming,Approved
+TXN-2026228,2026-03-30,Mekhala Kashyap,Operations,PRJ-GAMMA,Zomato for Business,Meals,14978,2696.04,INR,Direct Bill,Overtime dinner for finance team,Approved
+TXN-2026050,2026-03-26,Qabil Som,Legal & Compliance,PRJ-GAMMA,Atlassian Jira,Software,34518,6213.24,INR,Personal Card,Security suite subscription for employee laptops - Project Beta,Approved
+VIOL-V-7,2026-03-31,Gayathri Pal,Legal & Compliance,PRJ-BETA,Croma Electronics,Office Supplies,69306,12475.08,INR,Corporate Card,Misc electronics for office,Pending
+TXN-2026285,2026-04-23,Zarna Desai,Global Sales,CORP-GEN,Slack Technologies,Software,44433,7997.94,INR,Cash,Annual license renewal for development tools,Approved
+TXN-2026008,2026-03-18,Kamala Bhargava,Legal & Compliance,CORP-GEN,Lenskart (Corporate Eye Check),Office Supplies,1614,290.52,INR,Corporate Card,Stationery and printing supplies for Marketing - Project Titan,Approved
+TXN-2026090,2026-04-20,Arya Ganesh,Global Sales,PRJ-ALPHA,Lenskart (Corporate Eye Check),Office Supplies,7827,1408.86,INR,Direct Bill,Laptop accessories (chargers and mice),Pending
+TXN-2026421,2026-03-15,Eesha Bawa,Global Sales,PRJ-DELTA,Datadog Monitoring,Software,25796,4643.28,INR,Direct Bill,Security suite subscription for employee laptops - Project Alpha,Approved
+TXN-2026236,2026-03-31,Adweta Basak,Legal & Compliance,PRJ-GAMMA,Taj Mahal Hotel - Dining,Meals,2509,451.62,INR,Personal Card,Team lunch for project milestone celebration,Pending
+TXN-2026173,2026-03-16,Nandini Devan,Operations,PRJ-DELTA,Taj Hotels,Travel,5070,912.6,INR,Corporate Card,Accommodation for 2 nights - Tech Conference,Approved
+TXN-2026286,2026-04-15,Vedant Gandhi,Legal & Compliance,CORP-GEN,Social Offline,Meals,2880,518.4,INR,Personal Card,Coffee and snacks for departmental brainstorming,Approved
+TXN-2026452,2026-03-24,Omisha Gade,Product Engineering,PRJ-ALPHA,HP India,Office Supplies,8468,1524.24,INR,Corporate Card,"Breakroom supplies (tea, coffee, snacks)",Approved
+TXN-2026118,2026-04-09,Abeer Kashyap,Brand Marketing,PRJ-DELTA,Social Offline,Meals,1452,261.36,INR,Cash,Working lunch during weekend deployment - Project Titan,Approved
+TXN-2026271,2026-03-22,Banjeet Hari,Financial Planning,PRJ-GAMMA,Haldiram's,Meals,3025,544.5,INR,Cash,Team lunch for project milestone celebration,Approved
+TXN-2026330,2026-03-23,Mason Jhaveri,Operations,CORP-GEN,Indigo Airlines,Travel,6192,1114.56,INR,Personal Card,Accommodation for 2 nights - Tech Conference,Pending
+TXN-2026226,2026-04-19,Laban Gandhi,Legal & Compliance,PRJ-GAMMA,Taj Hotels,Travel,12821,2307.78,INR,Corporate Card,Auto-rickshaw reimbursement for local commute,Approved
+TXN-2026358,2026-03-30,Ojasvi Handa,Talent Acquisition,PRJ-DELTA,HP India,Office Supplies,13616,2450.88,INR,Direct Bill,Monitor stands for Engineering team,Approved
+TXN-2026283,2026-03-27,Jasmit Bhagat,Legal & Compliance,CORP-GEN,Amazon Business India,Office Supplies,6844,1231.92,INR,Direct Bill,"Breakroom supplies (tea, coffee, snacks)",Pending
+TXN-2026431,2026-03-30,Chakradhar Dasgupta,Financial Planning,PRJ-BETA,Lenskart (Corporate Eye Check),Office Supplies,879,158.22,INR,Corporate Card,Monitor stands for Engineering team,Approved
+TXN-2026121,2026-03-23,Tanish Ravel,Global Sales,PRJ-GAMMA,Urban Ladder,Office Supplies,11652,2097.36,INR,Personal Card,"Breakroom supplies (tea, coffee, snacks)",Approved
+TXN-2026183,2026-03-23,Omkaar Gade,Global Sales,CORP-GEN,Ola Cabs,Travel,5158,928.44,INR,Cash,Accommodation for 2 nights - Tech Conference,Pending
+TXN-2026373,2026-04-13,Yochana Sem,Brand Marketing,PRJ-ALPHA,Dell Technologies,Office Supplies,4815,866.7,INR,Personal Card,Monitor stands for Engineering team,Approved
+TXN-2026093,2026-04-11,Tripti Saini,Financial Planning,PRJ-ALPHA,Taj Hotels,Travel,10610,1909.8,INR,Direct Bill,Auto-rickshaw reimbursement for local commute,Approved
+TXN-2026225,2026-04-12,Advika Padmanabhan,Brand Marketing,PRJ-DELTA,Marriott International,Travel,367,66.06,INR,Cash,Cab from airport to hotel - Q3 Sales Kickoff,Approved
+TXN-2026085,2026-03-21,Edhitha Sura,Talent Acquisition,PRJ-ALPHA,Taj Mahal Hotel - Dining,Meals,11042,1987.56,INR,Corporate Card,Coffee and snacks for departmental brainstorming,Approved
+TXN-2026127,2026-03-13,Parth Karan,Talent Acquisition,PRJ-BETA,Lenskart (Corporate Eye Check),Office Supplies,887,159.66,INR,Corporate Card,Ergonomic chairs for new joiners,Approved
+TXN-2026108,2026-04-11,Saumya Sankar,Product Engineering,PRJ-BETA,Ola Cabs,Travel,4294,772.92,INR,Personal Card,Cab from airport to hotel - Q3 Sales Kickoff,Approved
+TXN-2026172,2026-03-22,Anvi Chaudhari,Brand Marketing,PRJ-GAMMA,Lenskart (Corporate Eye Check),Office Supplies,11915,2144.7,INR,Personal Card,Stationery and printing supplies for Marketing - Project Alpha,Approved
+TXN-2026227,2026-03-23,Upma Khanna,Legal & Compliance,PRJ-DELTA,Swiggy Corporate,Meals,9054,1629.72,INR,Personal Card,Dinner with potential client from ABC Corp - Project Titan,Pending
+TXN-2026096,2026-03-17,Amol Sandal,Legal & Compliance,PRJ-GAMMA,HP India,Office Supplies,7645,1376.1,INR,Corporate Card,Stationery and printing supplies for Marketing - Project Gamma,Approved
+TXN-2026024,2026-04-14,Gopal Choudhury,Legal & Compliance,PRJ-ALPHA,GitHub Enterprise,Software,27130,4883.4,INR,Personal Card,Monthly subscription for team collaboration,Approved
+TXN-2026132,2026-04-14,Aashi Chakraborty,Operations,PRJ-DELTA,MakeMyTrip Business,Travel,10126,1822.68,INR,Direct Bill,Flight to Bangalore for client meeting,Pending
+TXN-2026071,2026-03-25,Gaurika Dasgupta,Global Sales,PRJ-DELTA,Zomato for Business,Meals,13998,2519.64,INR,Cash,Overtime dinner for finance team,Approved
+TXN-2026410,2026-03-21,Harish Prabhakar,Product Engineering,PRJ-BETA,Staples,Office Supplies,14685,2643.3,INR,Direct Bill,Laptop accessories (chargers and mice),Approved
+VIOL-U-3,2026-04-03 01:24:10,Zashil Edwin,Financial Planning,CORP-GEN,Uber India,Travel,2250,112.5,INR,Personal Card,Cab ride from night club area back home,Pending
+TXN-2026208,2026-04-10,Dipta Raja,Financial Planning,PRJ-DELTA,Datadog Monitoring,Software,34778,6260.04,INR,Cash,Cloud infrastructure hosting for production environment - Project Titan,Pending
+TXN-2026031,2026-03-12,Rushil Choudhary,Talent Acquisition,PRJ-ALPHA,Staples,Office Supplies,11527,2074.86,INR,Personal Card,Stationery and printing supplies for Marketing - Project Beta,Pending
+VIOL-P-7,2026-04-20,Benjamin Rai,Operations,CORP-GEN,Disney+ Hotstar,Software,1499,269.82,INR,Corporate Card,Yearly subscription,Pending
+TXN-2026214,2026-04-20,Viraj Barad,Financial Planning,PRJ-ALPHA,Indigo Airlines,Travel,7944,1429.92,INR,Cash,Flight to Bangalore for client meeting,Approved
+TXN-2026453,2026-04-23,Laksh Uppal,Brand Marketing,PRJ-GAMMA,Amazon Business India,Office Supplies,13663,2459.34,INR,Personal Card,"Breakroom supplies (tea, coffee, snacks)",Approved
+TXN-2026016,2026-03-13,Nakul Subramanian,Legal & Compliance,PRJ-GAMMA,Swiggy Corporate,Meals,10562,1901.16,INR,Corporate Card,Dinner with potential client from ABC Corp - Project Alpha,Approved
+TXN-2026030,2026-04-08,Karan Tella,Financial Planning,PRJ-BETA,AWS Cloud Services,Software,8105,1458.9,INR,Corporate Card,Cloud infrastructure hosting for production environment,Approved
+TXN-2026046,2026-03-31,Faqid Dhar,Brand Marketing,CORP-GEN,Swiggy Corporate,Meals,8423,1516.14,INR,Corporate Card,Coffee and snacks for departmental brainstorming,Approved
+TXN-2026139,2026-04-15,Jacob Shetty,Financial Planning,PRJ-ALPHA,Urban Ladder,Office Supplies,12909,2323.62,INR,Cash,Monitor stands for Engineering team - Project Titan,Approved
+TXN-2026295,2026-03-19,Zayyan Gola,Operations,PRJ-DELTA,Urban Ladder,Office Supplies,12781,2300.58,INR,Cash,Stationery and printing supplies for Marketing - Project Beta,Approved
+TXN-2026299,2026-03-13,Divya Wali,Brand Marketing,PRJ-BETA,Lenskart (Corporate Eye Check),Office Supplies,13121,2361.78,INR,Personal Card,Laptop accessories (chargers and mice),Pending
+TXN-2026243,2026-04-04,Frederick Nagy,Talent Acquisition,PRJ-BETA,Haldiram's,Meals,6575,1183.5,INR,Corporate Card,Dinner with potential client from ABC Corp,Approved
+TXN-2026296,2026-04-04,Dominic Rama,Financial Planning,CORP-GEN,Social Offline,Meals,4555,819.9,INR,Personal Card,Team lunch for project milestone celebration,Approved
+TXN-2026360,2026-03-13,Alexander Mammen,Global Sales,PRJ-ALPHA,Dell Technologies,Office Supplies,5582,1004.76,INR,Personal Card,Ergonomic chairs for new joiners,Approved
+TXN-2026253,2026-03-25,Henry Nori,Global Sales,PRJ-BETA,Amazon Business India,Office Supplies,1416,254.88,INR,Corporate Card,Stationery and printing supplies for Marketing,Approved
+VIOL-M-3,2026-04-22,Advay Mani,Legal & Compliance,PRJ-DELTA,Fine Dining & Spirits,Meals,5197,935.46,INR,Corporate Card,Team dinner at expensive rooftop bar (Policy limit ₹2000),Pending
+TXN-2026062,2026-03-31,Anjali Kala,Product Engineering,PRJ-GAMMA,Uber India,Travel,6652,1197.36,INR,Direct Bill,Flight to Bangalore for client meeting - Project Gamma,Approved
+TXN-2026289,2026-03-12,Pallavi Behl,Talent Acquisition,PRJ-ALPHA,Ola Cabs,Travel,1688,303.84,INR,Personal Card,Flight to Bangalore for client meeting,Approved
+TXN-2026003,2026-03-12,Krish Bobal,Legal & Compliance,PRJ-DELTA,Slack Technologies,Software,23845,4292.1,INR,Corporate Card,Annual license renewal for development tools - Project Alpha,Approved
+TXN-2026336,2026-03-30,Nitara Balay,Global Sales,PRJ-ALPHA,Taj Mahal Hotel - Dining,Meals,14845,2672.1,INR,Cash,Coffee and snacks for departmental brainstorming - Project Gamma,Pending
+TXN-2026446,2026-03-20,Yashoda Narayan,Operations,CORP-GEN,Datadog Monitoring,Software,23521,4233.78,INR,Corporate Card,Monthly subscription for team collaboration,Pending
+TXN-2026348,2026-04-19,Quincy Ganesan,Operations,PRJ-BETA,Zomato for Business,Meals,7206,1297.08,INR,Corporate Card,Working lunch during weekend deployment,Approved
+TXN-2026101,2026-04-05,Urmi Ganesh,Brand Marketing,CORP-GEN,Atlassian Jira,Software,42426,7636.68,INR,Direct Bill,Security suite subscription for employee laptops,Approved
+TXN-2026300,2026-04-06,Onkar Yohannan,Product Engineering,CORP-GEN,Zoom Video Communications,Software,21246,3824.28,INR,Corporate Card,Security suite subscription for employee laptops,Pending
+TXN-2026315,2026-04-14,Imaran Naik,Global Sales,CORP-GEN,MakeMyTrip Business,Travel,12173,2191.14,INR,Direct Bill,Accommodation for 2 nights - Tech Conference,Approved
+TXN-2026462,2026-04-19,Dalbir Chaudhary,Global Sales,PRJ-BETA,Air India,Travel,13801,2484.18,INR,Cash,Cab from airport to hotel - Q3 Sales Kickoff,Approved
+TXN-2026447,2026-03-16,Tamanna Chandran,Brand Marketing,PRJ-DELTA,Zomato for Business,Meals,12545,2258.1,INR,Cash,Overtime dinner for finance team,Pending
+TXN-2026381,2026-04-10,Max Singh,Operations,PRJ-ALPHA,Dell Technologies,Office Supplies,7654,1377.72,INR,Cash,"Breakroom supplies (tea, coffee, snacks)",Pending
+TXN-2026000,2026-03-28,Guneet Arora,Product Engineering,PRJ-DELTA,Urban Ladder,Office Supplies,13291,2392.38,INR,Corporate Card,Stationery and printing supplies for Marketing,Approved
+TXN-2026002,2026-04-20,Faras Bajaj,Global Sales,PRJ-GAMMA,Amazon Business India,Office Supplies,502,90.36,INR,Corporate Card,"Breakroom supplies (tea, coffee, snacks) - Project Titan",Approved
+TXN-2026032,2026-03-17,Aadi Vasa,Product Engineering,PRJ-ALPHA,Taj Hotels,Travel,8372,1506.96,INR,Personal Card,Intercity train travel for branch audit,Approved
+TXN-2026317,2026-04-05,Onkar Jayaraman,Financial Planning,PRJ-BETA,Taj Hotels,Travel,8396,1511.28,INR,Cash,Auto-rickshaw reimbursement for local commute,Approved
+TXN-2026197,2026-04-23,Panini Sharma,Operations,PRJ-ALPHA,Zoom Video Communications,Software,42692,7684.56,INR,Personal Card,Monthly subscription for team collaboration - Project Beta,Pending
+TXN-2026097,2026-03-11,Fitan Samra,Product Engineering,PRJ-ALPHA,Urban Ladder,Office Supplies,744,133.92,INR,Personal Card,Stationery and printing supplies for Marketing,Approved
+TXN-2026167,2026-03-23,Victor Mishra,Legal & Compliance,PRJ-DELTA,HP India,Office Supplies,10359,1864.62,INR,Direct Bill,Monitor stands for Engineering team,Pending
+TXN-2026185,2026-04-01,Pushti Mangat,Operations,PRJ-BETA,Dell Technologies,Office Supplies,11056,1990.08,INR,Cash,Monitor stands for Engineering team - Project Alpha,Pending
+TXN-2026178,2026-04-09,Nidra Sabharwal,Financial Planning,PRJ-DELTA,MakeMyTrip Business,Travel,3431,617.58,INR,Corporate Card,Accommodation for 2 nights - Tech Conference,Approved
+TXN-2026369,2026-03-24,Ekta Lal,Legal & Compliance,CORP-GEN,Slack Technologies,Software,11454,2061.72,INR,Corporate Card,Annual license renewal for development tools,Pending
+TXN-2026043,2026-04-14,Manbir Das,Financial Planning,PRJ-DELTA,Zomato for Business,Meals,944,169.92,INR,Direct Bill,Coffee and snacks for departmental brainstorming,Approved
+TXN-2026195,2026-03-10,Aayush Ravel,Operations,CORP-GEN,MakeMyTrip Business,Travel,8611,1549.98,INR,Cash,Cab from airport to hotel - Q3 Sales Kickoff,Pending
+TXN-2026333,2026-03-31,Jagdish Rana,Brand Marketing,PRJ-BETA,Taj Mahal Hotel - Dining,Meals,6711,1207.98,INR,Personal Card,Working lunch during weekend deployment - Project Titan,Approved
+VIOL-V-3,2026-04-11,Divya Karpe,Brand Marketing,CORP-GEN,Croma Electronics,Office Supplies,62243,11203.74,INR,Corporate Card,Misc electronics for office,Pending
+TXN-2026218,2026-04-22,Upadhriti Balasubramanian,Legal & Compliance,PRJ-BETA,Uber India,Travel,9164,1649.52,INR,Personal Card,Accommodation for 2 nights - Tech Conference - Project Alpha,Pending
+TXN-2026426,2026-03-14,Charita Cherian,Financial Planning,CORP-GEN,MakeMyTrip Business,Travel,2432,437.76,INR,Direct Bill,Intercity train travel for branch audit - Project Titan,Pending
+TXN-2026379,2026-04-08,Shivansh Dara,Financial Planning,PRJ-GAMMA,Lenskart (Corporate Eye Check),Office Supplies,5386,969.48,INR,Direct Bill,Laptop accessories (chargers and mice),Pending
+VIOL-V-9,2026-04-04,Vincent Pandya,Global Sales,PRJ-GAMMA,Croma Electronics,Office Supplies,66793,12022.74,INR,Corporate Card,Misc electronics for office,Pending
+TXN-2026053,2026-03-11,Vinaya Patil,Operations,PRJ-ALPHA,Zoom Video Communications,Software,35160,6328.8,INR,Corporate Card,Security suite subscription for employee laptops,Pending
+VIOL-V-0,2026-04-22,Aryan Chatterjee,Operations,PRJ-GAMMA,Croma Electronics,Office Supplies,87896,15821.28,INR,Corporate Card,,Pending
+TXN-2026260,2026-04-10,Vrishti Subramaniam,Legal & Compliance,PRJ-BETA,HP India,Office Supplies,7248,1304.64,INR,Personal Card,Stationery and printing supplies for Marketing - Project Alpha,Approved
+TXN-2026111,2026-04-09,Kashvi Gera,Financial Planning,PRJ-GAMMA,Zoom Video Communications,Software,38736,6972.48,INR,Direct Bill,Monthly subscription for team collaboration,Approved
+TXN-2026237,2026-04-22,Tamanna Saini,Brand Marketing,PRJ-GAMMA,Dell Technologies,Office Supplies,2921,525.78,INR,Corporate Card,"Breakroom supplies (tea, coffee, snacks) - Project Titan",Approved
+TXN-2026413,2026-03-27,Oscar Parsa,Talent Acquisition,PRJ-ALPHA,Social Offline,Meals,11258,2026.44,INR,Personal Card,Working lunch during weekend deployment - Project Gamma,Approved
+TXN-2026160,2026-03-17,Ayushman Sidhu,Legal & Compliance,PRJ-GAMMA,MakeMyTrip Business,Travel,11667,2100.06,INR,Corporate Card,Flight to Bangalore for client meeting - Project Gamma,Approved
+TXN-2026204,2026-03-22,Maanas Kata,Talent Acquisition,PRJ-DELTA,MakeMyTrip Business,Travel,10564,1901.52,INR,Corporate Card,Accommodation for 2 nights - Tech Conference,Approved
+VIOL-V-8,2026-04-07,Kiaan Pant,Global Sales,PRJ-ALPHA,Croma Electronics,Office Supplies,85098,15317.64,INR,Corporate Card,,Pending
+TXN-2026392,2026-04-11,Falan Sura,Operations,CORP-GEN,Blue Tokai Coffee Roasters,Meals,5822,1047.96,INR,Corporate Card,Team lunch for project milestone celebration - Project Titan,Pending
+TXN-2026376,2026-04-22,Aarnav Kara,Operations,PRJ-ALPHA,Slack Technologies,Software,41580,7484.4,INR,Personal Card,API usage fees for third-party integrations,Pending
+VIOL-V-5,2026-04-15,Isaiah Ranganathan,Financial Planning,PRJ-GAMMA,Croma Electronics,Office Supplies,52271,9408.78,INR,Corporate Card,Misc electronics for office,Pending
+TXN-2026428,2026-04-20,Mitali Nori,Financial Planning,PRJ-DELTA,Atlassian Jira,Software,18817,3387.06,INR,Corporate Card,Monthly subscription for team collaboration,Pending
+VIOL-P-2,2026-04-17,Daksha Venkatesh,Operations,CORP-GEN,Zara Mall of India,Office Supplies,12500,2250.0,INR,Corporate Card,Work Blazers and shirts,Pending
+TXN-2026022,2026-04-04,Priya Singhal,Operations,PRJ-BETA,Staples,Office Supplies,7676,1381.68,INR,Direct Bill,Monitor stands for Engineering team,Approved
+TXN-2026198,2026-04-22,Mitesh Mangat,Legal & Compliance,PRJ-DELTA,Uber India,Travel,10839,1951.02,INR,Corporate Card,Accommodation for 2 nights - Tech Conference,Approved
+TXN-2026354,2026-04-05,Maya Kannan,Global Sales,PRJ-BETA,Zoom Video Communications,Software,6095,1097.1,INR,Cash,Cloud infrastructure hosting for production environment,Approved
+TXN-2026212,2026-04-04,Samaksh Kalla,Product Engineering,CORP-GEN,MakeMyTrip Business,Travel,11790,2122.2,INR,Corporate Card,Intercity train travel for branch audit - Project Beta,Approved
+TXN-2026279,2026-04-06,Laban Din,Brand Marketing,PRJ-ALPHA,Ola Cabs,Travel,361,64.98,INR,Personal Card,Cab from airport to hotel - Q3 Sales Kickoff - Project Alpha,Approved
+TXN-2026035,2026-03-19,Xavier Doshi,Brand Marketing,PRJ-GAMMA,Indigo Airlines,Travel,11395,2051.1,INR,Personal Card,Flight to Bangalore for client meeting - Project Beta,Pending
+VIOL-V-1,2026-04-20,Abha Gulati,Product Engineering,PRJ-GAMMA,Croma Electronics,Office Supplies,93115,16760.7,INR,Corporate Card,Misc electronics for office,Pending
+TXN-2026158,2026-04-18,Umang Puri,Product Engineering,CORP-GEN,Zomato for Business,Meals,2162,389.16,INR,Corporate Card,Overtime dinner for finance team,Approved
